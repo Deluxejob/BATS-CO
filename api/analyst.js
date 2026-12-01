@@ -396,7 +396,9 @@ export default async function handler(req, res) {
           endDate: String(t.endDate || ''),
           up7:    toNum(er.upLast7days),
           up30:   toNum(er.upLast30days),
-          down7:  toNum(er.downLast7days),
+          // Yahoo spells this one field with a capital D ("downLast7Days")
+          // while the other three are lowercase. Accept either spelling.
+          down7:  toNum(er.downLast7days != null ? er.downLast7days : er.downLast7Days),
           down30: toNum(er.downLast30days),
         };
       }).filter(x => x && [x.up7, x.up30, x.down7, x.down30].some(v => Number.isFinite(v))),

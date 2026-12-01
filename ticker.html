@@ -1182,6 +1182,15 @@
       font-size: 0.6rem;
       margin-top: 0.1rem;
     }
+    .eps-mini-warn {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.6rem;
+      line-height: 1.45;
+      color: var(--term-amber);
+      border-top: 1px dashed var(--term-border-soft);
+      margin-top: 0.35rem;
+      padding-top: 0.35rem;
+    }
     .eps-mini-chart {
       width: 100%;
       height: auto;
@@ -8322,7 +8331,7 @@
         renderEarnTrends(er, overview);
         // ---- EPS Trend (how consensus has moved) + EPS Revisions ---------
         renderEpsTrend(er?.epsTrendHistory);
-        renderEpsRevisions(er?.epsRevisions);
+        renderEpsRevisions(er?.epsRevisions, er?.epsTrendHistory);
         // ---- Earnings Growth Estimates (YoY EPS growth per period) --------
         renderGrowth(er?.growth);
       }
@@ -8931,7 +8940,24 @@
       // Render EPS Revisions — 4 mini charts, one per period. Each shows
       // green bars for "raised" and red bars for "lowered" over the last
       // 7 and 30 days.
-      function renderEpsRevisions(rows) {
+      // Yahoo's raised/lowered counts are sometimes stale or mislabelled.
+      // Returns true when a card's counts can't be squared with the EPS
+      // Trend numbers for the same period, so we can warn the reader.
+      function revisionsMismatch(r, t) {
+        const n = (v) => (Number.isFinite(v) ? v : 0);
+        // The last 7 days sit inside the last 30 days, so a 7-day count
+        // can never be bigger than the 30-day count.
+        if (n(r.up7) > n(r.up30) || n(r.down7) > n(r.down30)) return true;
+        if (!t || !Number.isFinite(t.current) || !Number.isFinite(t.d30) || t.d30 === 0) return false;
+        // Clearly more raises than cuts (or the reverse) over 30 days...
+        const net = n(r.up30) - n(r.down30);
+        if (Math.abs(net) < 5) return false;
+        // ...yet the average estimate barely moved, or moved the other way.
+        const movePct = (t.current - t.d30) / Math.abs(t.d30) * 100;
+        return net > 0 ? movePct < 0.25 : movePct > -0.25;
+      }
+
+      function renderEpsRevisions(rows, trendRows) {
         const section = document.getElementById('epsRevSection');
         const grid = document.getElementById('epsRevGrid');
         if (!section || !grid) return;
@@ -8944,9 +8970,14 @@
 
         grid.innerHTML = valid.map((r, i) => {
           const meta = PERIOD_LABELS[r.period] || { title: r.period.toUpperCase(), hint: () => '' };
+          const trend = (trendRows || []).find(t => t && t.period === r.period);
+          const warn = revisionsMismatch(r, trend)
+            ? `<div class="eps-mini-warn">&#9888; These counts don't match the EPS Trend above. Yahoo's revision counts can be out of date &mdash; trust the trend.</div>`
+            : '';
           return `<div class="eps-mini-card">
             <div class="eps-mini-title">${meta.title}<span class="sub">${meta.hint(r.endDate)}</span></div>
             <svg class="eps-mini-chart" id="epsRevSvg${i}"></svg>
+            ${warn}
           </div>`;
         }).join('');
 

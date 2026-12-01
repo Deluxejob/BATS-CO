@@ -127,6 +127,33 @@ def yahoo_quotes(syms):
     return {'symbols': syms, 'count': len(out), 'quotes': out}
 
 
+def analyst_passthrough(path, sym):
+    """/api/analyst needs the Finnhub key, so use the live site's answer, then
+    re-read Yahoo's epsRevisions here so the preview shows the same counts the
+    local copy of api/analyst.js would (including the oddly-spelled
+    "downLast7Days" field)."""
+    req = urllib.request.Request('https://bats.co' + path, headers={'User-Agent': UA})
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        payload = json.loads(resp.read().decode('utf-8'))
+    try:
+        yahoo_quotes([sym])  # makes sure the Yahoo cookie + crumb session exists
+        ua = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36'}
+        url = ('https://query1.finance.yahoo.com/v10/finance/quoteSummary/' + urllib.parse.quote(sym)
+               + '?modules=earningsTrend&crumb=' + urllib.parse.quote(_crumb['crumb']))
+        with _crumb['opener'].open(urllib.request.Request(url, headers=ua), timeout=20) as r:
+            trend = json.load(r)['quoteSummary']['result'][0]['earningsTrend']['trend']
+        raw = lambda v: v.get('raw') if isinstance(v, dict) else v
+        by_period = {t.get('period'): t.get('epsRevisions') or {} for t in trend}
+        for row in ((payload.get('earnings') or {}).get('epsRevisions') or []):
+            er = by_period.get(row.get('period')) or {}
+            d7 = er.get('downLast7days') if er.get('downLast7days') is not None else er.get('downLast7Days')
+            if raw(d7) is not None:
+                row['down7'] = raw(d7)
+    except Exception:  # noqa: BLE001 — the live payload alone is still a usable preview
+        pass
+    return payload
+
+
 SEC_UA = {'User-Agent': 'BATS.CO research (deluxejob@yahoo.com)'}
 
 
@@ -200,6 +227,12 @@ class Handler(SimpleHTTPRequestHandler):
                 req = urllib.request.Request('https://bats.co' + self.path, headers={'User-Agent': UA})
                 with urllib.request.urlopen(req, timeout=15) as resp:
                     return self.send_json(200, json.loads(resp.read().decode('utf-8')))
+            except Exception as e:  # noqa: BLE001
+                return self.send_json(502, {'error': str(e)})
+        if parsed.path == '/api/analyst':
+            sym = (urllib.parse.parse_qs(parsed.query).get('sym') or [''])[0].upper().strip()
+            try:
+                return self.send_json(200, analyst_passthrough(self.path, sym))
             except Exception as e:  # noqa: BLE001
                 return self.send_json(502, {'error': str(e)})
         if parsed.path.startswith('/api/'):
