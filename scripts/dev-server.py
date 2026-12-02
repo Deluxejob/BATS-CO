@@ -110,7 +110,7 @@ def yahoo_quotes(syms):
         div = num(q, 'trailingAnnualDividendYield')
         out[q.get('symbol')] = {
             'symbol': q.get('symbol'), 'shortName': q.get('shortName') or q.get('longName'),
-            'currency': q.get('currency'),
+            'currency': q.get('currency'), 'exchange': q.get('exchange'),
             'price': num(q, 'regularMarketPrice'), 'prevClose': num(q, 'regularMarketPreviousClose'),
             'dayChange': num(q, 'regularMarketChange'), 'dayChangePct': num(q, 'regularMarketChangePercent'),
             'open': num(q, 'regularMarketOpen'), 'dayHigh': num(q, 'regularMarketDayHigh'), 'dayLow': num(q, 'regularMarketDayLow'),

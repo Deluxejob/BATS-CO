@@ -6763,17 +6763,41 @@
       // single, page-consistent source.
 
       // 4) Technical Analysis (buy/sell gauge)
-      mountTvWidget('techWidgetMount', 'https://s3.tradingview.com/external-embedding/embed-widget-technical-analysis.js', {
-        interval: '1D',
-        width: '100%',
-        isTransparent: true,
-        height: 600,
-        symbol: tvSymbol,
-        showIntervalTabs: true,
-        displayMode: 'multiple',
-        locale: 'en',
-        colorTheme: 'dark',
-      });
+      // TradingView's gauge shows "Permission denied" for a bare ticker
+      // like "OKTA" — it needs the exchange in front ("NASDAQ:OKTA"). We
+      // ask our quote API for Yahoo's exchange code and translate it. If
+      // the lookup fails or the code is unknown we fall back to the bare
+      // ticker, which is what the page did before.
+      const TV_EXCHANGE = {
+        NMS: 'NASDAQ', NGM: 'NASDAQ', NCM: 'NASDAQ',   // Nasdaq's three tiers
+        NYQ: 'NYSE',
+        ASE: 'AMEX', PCX: 'AMEX',                      // NYSE American + NYSE Arca (most ETFs)
+        BTS: 'CBOE',                                   // Cboe-listed ETFs
+        PNK: 'OTC', OQB: 'OTC', OQX: 'OTC',
+      };
+      (async function mountTechWidget() {
+        let techSymbol = tvSymbol;
+        try {
+          const r = await fetch('/api/quote?syms=' + encodeURIComponent(sym));
+          if (r.ok) {
+            const q = ((await r.json()).quotes || {})[sym];
+            const prefix = q && TV_EXCHANGE[q.exchange];
+            // Yahoo writes share classes with a dash (BRK-B), TradingView with a dot (BRK.B).
+            if (prefix) techSymbol = prefix + ':' + sym.replace('-', '.');
+          }
+        } catch (e) { /* keep the bare ticker */ }
+        mountTvWidget('techWidgetMount', 'https://s3.tradingview.com/external-embedding/embed-widget-technical-analysis.js', {
+          interval: '1D',
+          width: '100%',
+          isTransparent: true,
+          height: 600,
+          symbol: techSymbol,
+          showIntervalTabs: true,
+          displayMode: 'multiple',
+          locale: 'en',
+          colorTheme: 'dark',
+        });
+      })();
 
       // ----- News panel height matcher -----
       // Keep the top-right news card exactly the same height as the left

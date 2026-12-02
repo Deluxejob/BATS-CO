@@ -43,7 +43,10 @@ function compactQuote(q) {
     symbol:                 q.symbol || null,
     shortName:              q.shortName || q.longName || null,
     currency:               q.currency || null,
-    price:                  pick('regularMarketPrice'),
+    // Yahoo's exchange code ("NMS", "NYQ", "PCX"...). The ticker page turns
+    // it into the "NASDAQ:" / "NYSE:" prefix TradingView's gauge requires.
+    exchange:               q.exchange || null,
+    price:                 pick('regularMarketPrice'),
     prevClose:              pick('regularMarketPreviousClose'),
     dayChange:              pick('regularMarketChange'),
     dayChangePct:           pick('regularMarketChangePercent'),
