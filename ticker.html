@@ -6790,7 +6790,10 @@
           interval: '1D',
           width: '100%',
           isTransparent: true,
-          height: 600,
+          // Wide screens show the three dials side by side, which fits in
+          // 420px. Phones and tablets stack them one above the other, so
+          // keep the taller 600px box there or the lower dials get cut off.
+          height: (document.getElementById('techWidgetMount').clientWidth || window.innerWidth) < 900 ? 600 : 420,
           symbol: techSymbol,
           showIntervalTabs: true,
           displayMode: 'multiple',
