@@ -1,22 +1,281 @@
 {
   "source": "Yahoo Finance / query1.finance.yahoo.com search endpoint",
   "query": "S&P 500",
-  "fetchedAt": 1796266483,
-  "latestPublishedAt": 1796266178,
+  "fetchedAt": 1796303242,
+  "latestPublishedAt": 1796302678,
   "items": [
     {
-      "title": "Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq futures drop amid encryption fears, with Nvidia CEO hearing ahead",
+      "link": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html",
+      "publisher": "Yahoo Finance",
+      "publishedAt": 1796302678,
+      "id": "9e09fa35-c163-46e3-9e54-282a5ac1d9a5"
+    },
+    {
+      "title": "Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing",
       "link": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html",
       "publisher": "Investor's Business Daily",
-      "publishedAt": 1796266178,
+      "publishedAt": 1796302498,
       "id": "792f8537-62d0-376c-8b8e-64abdfedf94a"
     },
     {
-      "title": "U.S. stock futures fall as Nvidia faces more scrutiny, rate hike jitters grow",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-fall-nvidia-005906420.html",
+      "title": "Remembering Warren Buffett: Here's What $1,000 in Berkshire Hathaway Became Under His Leadership",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/remembering-warren-buffett-heres-1-125301152.html",
+      "publisher": "Motley Fool",
+      "publishedAt": 1796302381,
+      "id": "49ae8f21-a3c2-3095-a1ad-27150dc06e10"
+    },
+    {
+      "title": "AI Agents Move to the Center of Software Security and Operations",
+      "link": "https://finance.yahoo.com/technology/ai/articles/ai-agents-move-center-software-125200210.html",
+      "publisher": "CNW Group",
+      "publishedAt": 1796302320,
+      "id": "69e61130-0c6f-389f-ada4-5a59e1ffe70a"
+    },
+    {
+      "title": "What Put Applied Digital Ahead Of Its Industry?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/put-applied-digital-ahead-industry-123801420.html",
+      "publisher": "Trefis",
+      "publishedAt": 1796301481,
+      "id": "62aef7fe-6a14-30a5-9471-a7651dd3a3ec"
+    },
+    {
+      "title": "Stocks Down Pre-Bell as Traders Await Nvidia CEO's Senate Testimony",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-down-pre-bell-traders-123446719.html",
+      "publisher": "MT Newswires",
+      "publishedAt": 1796301286,
+      "id": "de1f3a19-e804-336a-8710-2bec0a72d5b7"
+    },
+    {
+      "title": "Seagate's CEO Says Earnings Hit A Record. True?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/seagates-ceo-says-earnings-hit-123345494.html",
+      "publisher": "Trefis",
+      "publishedAt": 1796301225,
+      "id": "5a0aed5d-1696-312b-9983-f805cb241076"
+    },
+    {
+      "title": "Why Has Vistra Gone Quiet On This Business?",
+      "link": "https://finance.yahoo.com/energy/articles/why-vistra-gone-quiet-business-123124999.html",
+      "publisher": "Trefis",
+      "publishedAt": 1796301084,
+      "id": "c30043dc-f9a8-3c36-898f-1d89b2c2120f"
+    },
+    {
+      "title": "Has Regeneron Stock Become A Different Bet?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/regeneron-stock-become-different-bet-123124743.html",
+      "publisher": "Trefis",
+      "publishedAt": 1796301084,
+      "id": "eca7e64d-6230-3ca4-9aec-0e21e5eab3c7"
+    },
+    {
+      "title": "How Much Lower Could Archer Aviation Stock Go?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/much-lower-could-archer-aviation-122917833.html",
+      "publisher": "Trefis",
+      "publishedAt": 1796300957,
+      "id": "0c1206dc-2b8b-3527-8bf2-8f424f8796d1"
+    },
+    {
+      "title": "What Was Mastercard Telling You Before Its Stock Ran?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/mastercard-telling-stock-ran-122505065.html",
+      "publisher": "Trefis",
+      "publishedAt": 1796300705,
+      "id": "e730cc2d-a952-3080-91e8-217cd6cb96d1"
+    },
+    {
+      "title": "Is United Rentals Stock Paying You Enough For The Swings?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/united-rentals-stock-paying-enough-122256703.html",
+      "publisher": "Trefis",
+      "publishedAt": 1796300576,
+      "id": "5c198577-b34f-3459-a814-7e5927ec787f"
+    },
+    {
+      "title": "Should Micron's Jump Change Your View Of The Stock?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/microns-jump-change-view-stock-122256573.html",
+      "publisher": "Trefis",
+      "publishedAt": 1796300576,
+      "id": "651547f9-f250-324c-b69b-9e6f1a71dd4d"
+    },
+    {
+      "title": "How Much Upside Is Left In Cintas Stock?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/much-upside-left-cintas-stock-121935726.html",
+      "publisher": "Trefis",
+      "publishedAt": 1796300375,
+      "id": "cb9b24f0-8e4e-31be-95f4-a44c7a969f86"
+    },
+    {
+      "title": "Tesla's Expensive Stock Means SpaceX Risks Overpaying in Merger",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-expensive-stock-means-spacex-111535069.html",
+      "publisher": "Bloomberg",
+      "publishedAt": 1796300336,
+      "id": "b0428822-0dc6-36d2-83de-3b0134e0d93d"
+    },
+    {
+      "title": "What Could Lift American Airlines Stock To $17?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/could-lift-american-airlines-stock-121725237.html",
+      "publisher": "Trefis",
+      "publishedAt": 1796300245,
+      "id": "fe0f1d05-3f4f-37c0-9c3b-fd508b0ec3bd"
+    },
+    {
+      "title": "Is ATI Stock Increasing Your Market Risk?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/ati-stock-increasing-market-risk-121518435.html",
+      "publisher": "Trefis",
+      "publishedAt": 1796300118,
+      "id": "db95440e-d06a-39c7-8d0c-9696d0b0935b"
+    },
+    {
+      "title": "Is AppLovin Stock Paying You Enough For The Swings?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/applovin-stock-paying-enough-swings-121307035.html",
+      "publisher": "Trefis",
+      "publishedAt": 1796299987,
+      "id": "d25a04ac-7f64-3520-add5-c7669487c5eb"
+    },
+    {
+      "title": "Trump’s Team Is Weighing an Investor Tax Break That Could Cost $1 Trillion",
+      "link": "https://finance.yahoo.com/economy/policy/articles/trump-team-weighing-investor-tax-121229016.html",
+      "publisher": "24/7 Wall St.",
+      "publishedAt": 1796299949,
+      "id": "90ed3934-02da-3142-b8bd-6c39fa7dca60"
+    },
+    {
+      "title": "No News Is Bad News at Tesla’s Annual Meeting",
+      "link": "https://finance.yahoo.com/m/94a8eb50-85eb-371c-9804-cd3d481357e2/no-news-is-bad-news-at.html",
+      "publisher": "Barrons.com",
+      "publishedAt": 1796299800,
+      "id": "94a8eb50-85eb-371c-9804-cd3d481357e2"
+    },
+    {
+      "title": "Why Has Newell Brands Stock Doubled In A Year?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-newell-brands-stock-doubled-120921030.html",
+      "publisher": "Trefis",
+      "publishedAt": 1796299761,
+      "id": "18e775fb-3095-350a-8b16-abeecbbba85e"
+    },
+    {
+      "title": "What Should Autodesk Stock Holders Watch Now?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/autodesk-stock-holders-watch-now-120921655.html",
+      "publisher": "Trefis",
+      "publishedAt": 1796299761,
+      "id": "35310234-17e4-3bf3-948f-a1bafc46637f"
+    },
+    {
+      "title": "No Comeback? 15% Nvidia Broke This $1 Million Plan",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/no-comeback-15-nvidia-broke-120921078.html",
+      "publisher": "Trefis",
+      "publishedAt": 1796299761,
+      "id": "f085125a-29a2-32e9-b955-5892e960db86"
+    },
+    {
+      "title": "Did The Market Read CoreWeave's Slide Right?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/did-market-read-coreweaves-slide-120712623.html",
+      "publisher": "Trefis",
+      "publishedAt": 1796299632,
+      "id": "123b4853-f3cd-397e-9013-182b8a712967"
+    },
+    {
+      "title": "Is Fast-Growing Hims & Hers Stock A Buy Now?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/fast-growing-hims-hers-stock-120712836.html",
+      "publisher": "Trefis",
+      "publishedAt": 1796299632,
+      "id": "a6a98869-fc18-3d29-9b9d-8e5108da1244"
+    },
+    {
+      "title": "Why Recent Retirees Should Fear A Steep Stock Market Decline",
+      "link": "https://finance.yahoo.com/m/84e7ccd6-10c6-377e-a409-949ee11567e2/why-recent-retirees-should.html",
+      "publisher": "Investor's Business Daily",
+      "publishedAt": 1796299210,
+      "id": "84e7ccd6-10c6-377e-a409-949ee11567e2"
+    },
+    {
+      "title": "5 Low-Leverage Stocks That Can Help Shield Your Portfolio From Market Volatility",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/5-low-leverage-stocks-help-115100446.html",
+      "publisher": "Zacks",
+      "publishedAt": 1796298660,
+      "id": "126e9c54-edc3-3f58-9ad3-3db88e0766fe"
+    },
+    {
+      "title": "Dow’s Winning Streak Is in Danger as Tech Triple Threat Spooks the Market",
+      "link": "https://finance.yahoo.com/m/c3fa3eb5-7ee8-371f-b97c-110b46113945/dow%E2%80%99s-winning-streak-is-in.html",
+      "publisher": "Barrons.com",
+      "publishedAt": 1796297303,
+      "id": "c3fa3eb5-7ee8-371f-b97c-110b46113945"
+    },
+    {
+      "title": "Pending Huang Capitol Show Dents Wall Street Pre-Bell; Asia, Europe Up",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/pending-huang-capitol-show-dents-111313886.html",
+      "publisher": "MT Newswires",
+      "publishedAt": 1796296393,
+      "id": "da9b1c16-3b7e-3097-af17-4546f5449906"
+    },
+    {
+      "title": "Salesforce Isn’t Worried About AI Disruption. The Market Still Is.",
+      "link": "https://finance.yahoo.com/m/dc9ce493-9175-3cef-83c0-1a95e625606b/salesforce-isn%E2%80%99t-worried.html",
+      "publisher": "Barrons.com",
+      "publishedAt": 1796295060,
+      "id": "dc9ce493-9175-3cef-83c0-1a95e625606b"
+    },
+    {
+      "title": "Your Stock Portfolio Created a Windfall. How to Protect It for Your Heirs.",
+      "link": "https://finance.yahoo.com/m/c000683d-2a4d-3978-b626-6ff358175881/your-stock-portfolio-created.html",
+      "publisher": "Barrons.com",
+      "publishedAt": 1796293800,
+      "id": "c000683d-2a4d-3978-b626-6ff358175881"
+    },
+    {
+      "title": "Stocks up for sixth day but Nvidia and security fears limit gains",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-market-rebound-battles-sixth-014751368.html",
+      "publisher": "Reuters",
+      "publishedAt": 1796293211,
+      "id": "cc392cfb-1dc3-3473-b6f4-c5dc0ed65ac8"
+    },
+    {
+      "title": "Stock Futures Mixed as Investors Await Huang Testimony",
+      "link": "https://finance.yahoo.com/m/aa5b8ca2-c1b2-3cf3-8f3e-7a21e500f603/stock-futures-mixed-as.html",
+      "publisher": "The Wall Street Journal",
+      "publishedAt": 1796291940,
+      "id": "aa5b8ca2-c1b2-3cf3-8f3e-7a21e500f603"
+    },
+    {
+      "title": "2 Words From Fed Chair Kevin Warsh May Have Turned Wall Street's AI-Driven Bull Market on Its Head",
+      "link": "https://finance.yahoo.com/economy/policy/articles/2-words-fed-chair-kevin-092602369.html",
+      "publisher": "Motley Fool",
+      "publishedAt": 1796289962,
+      "id": "a3123e55-5b57-3406-9b3e-a4668b3da3f9"
+    },
+    {
+      "title": "The Stock Market Is Repeating a Pattern That Warren Buffett Has Warned About. Here's What History Says Is Coming.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-repeating-pattern-warren-082002610.html",
+      "publisher": "Motley Fool",
+      "publishedAt": 1796286002,
+      "id": "bf817e05-90ae-3904-8e70-697dbce9b112"
+    },
+    {
+      "title": "Stock Market News for Dec 3, 2026",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-3-081400488.html",
+      "publisher": "Zacks",
+      "publishedAt": 1796285640,
+      "id": "2f736dab-0ba0-3bbd-88ca-64dbf24ffa40"
+    },
+    {
+      "title": "Bitcoin Fails To Hold $60,000 As AI Trade Slumps: Michaël Van De Poppe Says Accumulate In Bear Market To Be ‘A God In The Bull Market’",
+      "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-fails-hold-60-000-053131069.html",
+      "publisher": "Stocktwits",
+      "publishedAt": 1796275891,
+      "id": "8d8ab2f4-f0b0-308d-872e-f31723dba8e5"
+    },
+    {
+      "title": "Asian stocks advance as chipmakers rebound, Nvidia scrutiny keeps AI trade on edge",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-rise-korea-taiwan-043244348.html",
       "publisher": "Investing.com",
-      "publishedAt": 1796259546,
-      "id": "8f0589ea-2171-3bed-bed7-4789ee1d6f44"
+      "publishedAt": 1796272364,
+      "id": "72c8fbd2-b444-3311-a6d1-6404cc1dfdfc"
+    },
+    {
+      "title": "Dow, S&P 500 Futures Slip, Nasdaq Futures Gain Amid Focus On Huang’s Congress Testimony And Fed Policy Decision: BB, CRM, SNOW, MDB Garner Attention",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-futures-slip-024719062.html",
+      "publisher": "Stocktwits",
+      "publishedAt": 1796266039,
+      "id": "84665c13-ce95-3db1-b978-cef0e3f11806"
     },
     {
       "title": "Review & Preview: An Old-School Win",
@@ -24,20 +283,6 @@
       "publisher": "Barrons.com",
       "publishedAt": 1796259300,
       "id": "19e07286-4ebb-3a7e-b310-44c609b85752"
-    },
-    {
-      "title": "Why Ooma Stock Was a Winner on Wednesday",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-ooma-stock-winner-wednesday-002720602.html",
-      "publisher": "Motley Fool",
-      "publishedAt": 1796257640,
-      "id": "c60efcfa-253b-3c23-aa23-13cb37cc04f2"
-    },
-    {
-      "title": "George Kamel to a 70-Year-Old Who Wants Out: “Time in the Market Beats Timing the Market”",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/george-kamel-70-old-wants-000729621.html",
-      "publisher": "24/7 Wall St.",
-      "publishedAt": 1796256449,
-      "id": "2562fb2e-fa83-363b-808f-b7bbc2704865"
     },
     {
       "title": "SMH Just Had Its Longest Losing Streak of 2026. Here's Why I'm Treating It as the Best Sale of the Year.",
@@ -54,25 +299,11 @@
       "id": "bc4e137c-e449-3121-8f92-8d49b44574e4"
     },
     {
-      "title": "RSP Has Nearly Doubled VOO's 2026 Gain. Should You Switch?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/rsp-nearly-doubled-voos-2026-234302146.html",
-      "publisher": "Motley Fool",
-      "publishedAt": 1796254982,
-      "id": "2519154c-a5a8-3475-b800-f503ac54f66a"
-    },
-    {
       "title": "Stock Market Today, Dec. 2: UiPath Slides Ahead of Earnings as Analysts Cut Price Targets",
       "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-2-230448491.html",
       "publisher": "Motley Fool",
       "publishedAt": 1796252688,
       "id": "cf5eec1b-a752-344d-9b39-cd399313f49b"
-    },
-    {
-      "title": "MongoDB Delivers a Beat and Raise—and the Stock Gets Punished Anyway",
-      "link": "https://finance.yahoo.com/m/6351592f-0223-35a7-928f-829a8b15c751/mongodb-delivers-a-beat-and.html",
-      "publisher": "Barrons.com",
-      "publishedAt": 1796252100,
-      "id": "6351592f-0223-35a7-928f-829a8b15c751"
     },
     {
       "title": "Healthcare Shines, Helping Dow Notch a 7-Day Gain",
@@ -82,165 +313,11 @@
       "id": "16465145-3d13-3608-b76d-183b0aad1d8e"
     },
     {
-      "title": "One Great Chart: Buffett’s Investing Prowess",
-      "link": "https://finance.yahoo.com/m/e250812d-670c-3a12-972f-5d5e0cd3ad0c/one-great-chart%3A-buffett%E2%80%99s.html",
-      "publisher": "The Wall Street Journal",
-      "publishedAt": 1796251501,
-      "id": "e250812d-670c-3a12-972f-5d5e0cd3ad0c"
-    },
-    {
       "title": "BC-Select Stock Indices",
       "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223012745.html",
       "publisher": "Associated Press",
       "publishedAt": 1796250612,
       "id": "74df975b-8b97-3a25-bf14-570f018b7301"
-    },
-    {
-      "title": "Stock Market Today, Dec. 2: Marvell Rises on Record Revenue and Raised Outlook",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-2-223004472.html",
-      "publisher": "Motley Fool",
-      "publishedAt": 1796250604,
-      "id": "aa3ff66c-7cfa-3306-96fb-f7e3dbb88210"
-    },
-    {
-      "title": "If You'd Invested $1,000 in Clorox (CLX) Stock 3 Years Ago, Here's What You'd Have Today",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/youd-invested-1-000-clorox-222902169.html",
-      "publisher": "Motley Fool",
-      "publishedAt": 1796250542,
-      "id": "95ac7f63-1387-3364-8d29-e33e75c24641"
-    },
-    {
-      "title": "Salesforce Isn’t Worried About AI Disruption. The Market Still Is.",
-      "link": "https://finance.yahoo.com/m/dc9ce493-9175-3cef-83c0-1a95e625606b/salesforce-isn%E2%80%99t-worried.html",
-      "publisher": "Barrons.com",
-      "publishedAt": 1796250240,
-      "id": "dc9ce493-9175-3cef-83c0-1a95e625606b"
-    },
-    {
-      "title": "Stock Market Today, Dec. 2: Dow Jumps More Than 300 Points as Tech Stocks Slide. Is Wall Street Rotating Away From AI?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-2-222309769.html",
-      "publisher": "Motley Fool",
-      "publishedAt": 1796250189,
-      "id": "46192a54-767f-36bd-9c28-36fb809848b1"
-    },
-    {
-      "title": "Stock Market Today, Dec. 2: Amazon Unveils New AWS AI and Cloud Products at re:Invent",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-2-221701839.html",
-      "publisher": "Motley Fool",
-      "publishedAt": 1796249821,
-      "id": "8a890c46-5150-3af3-8084-4037b8d28d47"
-    },
-    {
-      "title": "Nucor (NUE) Suffers a Larger Drop Than the General Market: Key Insights",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nucor-nue-suffers-larger-drop-221502196.html",
-      "publisher": "Zacks",
-      "publishedAt": 1796249702,
-      "id": "274e4067-0050-3e3c-9f03-04ad4c4d7b8c"
-    },
-    {
-      "title": "Why American Airlines (AAL) Dipped More Than Broader Market Today",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-american-airlines-aal-dipped-221502501.html",
-      "publisher": "Zacks",
-      "publishedAt": 1796249702,
-      "id": "b66d13e4-fa45-3693-8461-72e1e320cd65"
-    },
-    {
-      "title": "Steel Dynamics (STLD) Falls More Steeply Than Broader Market: What Investors Need to Know",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/steel-dynamics-stld-falls-more-221502356.html",
-      "publisher": "Zacks",
-      "publishedAt": 1796249702,
-      "id": "f24355ae-5489-3b25-b430-1e989d8b1cd4"
-    },
-    {
-      "title": "The Stock Market Just Ended Its Worst November Since 2008. History Says What the Next 12 Months Have Held.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-just-ended-worst-221301522.html",
-      "publisher": "Motley Fool",
-      "publishedAt": 1796249581,
-      "id": "6433bf22-5672-3725-b5c6-9d20517dd4da"
-    },
-    {
-      "title": "Update: Communication Services, Technology Weigh on US Equity Indexes as Nvidia CEO Undergoes Scrutiny",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/communication-services-technology-weigh-us-221300192.html",
-      "publisher": "MT Newswires",
-      "publishedAt": 1796249580,
-      "id": "d4ae30ac-a527-34f1-a33e-34195c6853d0"
-    },
-    {
-      "title": "Trading Day: AI nerves, dollar's verve",
-      "link": "https://finance.yahoo.com/markets/currencies/articles/trading-day-ai-nerves-dollars-220709730.html",
-      "publisher": "Reuters",
-      "publishedAt": 1796249229,
-      "id": "e5362677-ffa1-329e-82c4-c18c7f2688e2"
-    },
-    {
-      "title": "Atlassian, Skydance, and Coinbase Each Fell About 20% In November. Only 1 Is a Stock I'd Buy For 2027.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/atlassian-skydance-coinbase-fell-20-220702240.html",
-      "publisher": "Motley Fool",
-      "publishedAt": 1796249222,
-      "id": "75a02ede-a0c7-36c5-81a5-879ccd09cbf8"
-    },
-    {
-      "title": "Tech stocks lag as traders weigh AI trade, Fed path",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-bounce-while-dollar-025506646.html",
-      "publisher": "Reuters",
-      "publishedAt": 1796249009,
-      "id": "4afb008d-e79a-3a64-9779-25b0eec16a1e"
-    },
-    {
-      "title": "Paccar (PCAR) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/paccar-pcar-sees-more-significant-220002991.html",
-      "publisher": "Zacks",
-      "publishedAt": 1796248802,
-      "id": "4b4b9647-57ab-35d9-886a-1ce0ffa933df"
-    },
-    {
-      "title": "Here's Why Texas Instruments (TXN) Fell More Than Broader Market",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/heres-why-texas-instruments-txn-215002987.html",
-      "publisher": "Zacks",
-      "publishedAt": 1796248202,
-      "id": "1f0c67ff-fed1-32b8-8363-ca99c79f21f3"
-    },
-    {
-      "title": "RTX (RTX) Advances While Market Declines: Some Information for Investors",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/rtx-rtx-advances-while-market-215002878.html",
-      "publisher": "Zacks",
-      "publishedAt": 1796248202,
-      "id": "d88933e5-afc0-3858-8d26-ebf03fc44976"
-    },
-    {
-      "title": "UnitedHealth Group (UNH) Rises As Market Takes a Dip: Key Facts",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-group-unh-rises-market-214502267.html",
-      "publisher": "Zacks",
-      "publishedAt": 1796247902,
-      "id": "152b5cb6-7200-32ba-8405-3a156abcf1f3"
-    },
-    {
-      "title": "Why TSMC (TSM) Dipped More Than Broader Market Today",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-tsmc-tsm-dipped-more-214502672.html",
-      "publisher": "Zacks",
-      "publishedAt": 1796247902,
-      "id": "470814ef-7e11-375c-8045-ecae8ed86e40"
-    },
-    {
-      "title": "Nextpower (NXT) Suffers a Larger Drop Than the General Market: Key Insights",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nextpower-nxt-suffers-larger-drop-214502664.html",
-      "publisher": "Zacks",
-      "publishedAt": 1796247902,
-      "id": "7dc15e73-60af-3511-997b-0f2ac14ab820"
-    },
-    {
-      "title": "U.S. Stocks Mixed as AI Rebound Stalls",
-      "link": "https://finance.yahoo.com/m/2e428e80-a780-3a0b-82fc-986a853d9490/u.s.-stocks-mixed-as-ai.html",
-      "publisher": "The Wall Street Journal",
-      "publishedAt": 1796247900,
-      "id": "2e428e80-a780-3a0b-82fc-986a853d9490"
-    },
-    {
-      "title": "Tech stock rebound stalls after US lawmakers grill Nvidia execs",
-      "link": "https://finance.yahoo.com/technology/ai/articles/tech-firms-extend-rally-ai-024809317.html",
-      "publisher": "AFP",
-      "publishedAt": 1796247759,
-      "id": "662d5e2f-439e-3d44-bbab-468cbdbfbb05"
     },
     {
       "title": "This Vanguard ETF Might Be Even Better For Investors Using Warren Buffett’s 90/10 Portfolio Than An S&P 500 Index Fund",
