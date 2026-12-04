@@ -1,1368 +1,690 @@
 {
-  "generatedAt": 1796367660,
+  "generatedAt": 1796402305,
   "gainers": [
     {
-      "symbol": "NTSK",
-      "shortName": "Netskope, Inc.",
-      "price": 37.03,
-      "changePct": 30.7556,
-      "change": 8.71,
-      "volume": 28262661,
-      "marketCap": 15130003456
+      "symbol": "ATRC",
+      "shortName": "AtriCure, Inc.",
+      "price": 64.81,
+      "changePct": 21.617558,
+      "change": 11.519997,
+      "volume": 587912,
+      "marketCap": 3300273152
     },
     {
-      "symbol": "QNT",
-      "shortName": "Quantinuum Inc.",
-      "price": 56.15,
-      "changePct": 27.6426,
-      "change": 12.16,
-      "volume": 12158508,
-      "marketCap": 15042260992
+      "symbol": "DOCU",
+      "shortName": "DocuSign, Inc.",
+      "price": 89.5,
+      "changePct": 16.657976,
+      "change": 12.779999,
+      "volume": 6078940,
+      "marketCap": 16727769088
     },
     {
-      "symbol": "IONQ",
-      "shortName": "IonQ, Inc.",
-      "price": 34.64,
-      "changePct": 20.3195,
-      "change": 5.85,
-      "volume": 81799464,
-      "marketCap": 16034228224
-    },
-    {
-      "symbol": "BIIB",
-      "shortName": "Biogen Inc.",
-      "price": 308.25,
-      "changePct": 18.7084,
-      "change": 48.58,
-      "volume": 5834839,
-      "marketCap": 45565583360
-    },
-    {
-      "symbol": "FFIV",
-      "shortName": "F5, Inc.",
-      "price": 391.9,
-      "changePct": 18.1418,
-      "change": 60.18,
-      "volume": 2850316,
-      "marketCap": 22313252864
-    },
-    {
-      "symbol": "LSCC",
-      "shortName": "Lattice Semiconductor Corporati",
-      "price": 143.97,
-      "changePct": 18.0856,
-      "change": 22.05,
-      "volume": 11126676,
-      "marketCap": 20476233728
-    },
-    {
-      "symbol": "SAIL",
-      "shortName": "SailPoint, Inc.",
-      "price": 27.46,
-      "changePct": 17.6521,
-      "change": 4.12,
-      "volume": 10168631,
-      "marketCap": 15677232128
-    },
-    {
-      "symbol": "RBRK",
-      "shortName": "Rubrik, Inc.",
-      "price": 118.74,
-      "changePct": 16.4003,
-      "change": 16.73,
-      "volume": 6986898,
-      "marketCap": 24440082432
-    },
-    {
-      "symbol": "RGTI",
-      "shortName": "Rigetti Computing, Inc.",
-      "price": 12.03,
-      "changePct": 16.1197,
-      "change": 1.67,
-      "volume": 60626121,
-      "marketCap": 4123679488
-    },
-    {
-      "symbol": "QLYS",
-      "shortName": "Qualys, Inc.",
-      "price": 243.7,
-      "changePct": 15.3664,
-      "change": 32.46,
-      "volume": 1161818,
-      "marketCap": 8507424768
-    },
-    {
-      "symbol": "ZS",
-      "shortName": "Zscaler, Inc.",
-      "price": 302.75,
-      "changePct": 14.2712,
-      "change": 37.81,
-      "volume": 6930768,
-      "marketCap": 49689878528
-    },
-    {
-      "symbol": "PANW",
-      "shortName": "Palo Alto Networks, Inc.",
-      "price": 461.91,
-      "changePct": 14.1703,
-      "change": 57.33,
-      "volume": 19994500,
-      "marketCap": 379228127232
-    },
-    {
-      "symbol": "LYCA",
-      "shortName": "Lycia Therapeutics, Inc.",
-      "price": 42.96,
-      "changePct": 13.6207,
-      "change": 5.15,
-      "volume": 542374,
-      "marketCap": 2477956864
-    },
-    {
-      "symbol": "CRWD",
-      "shortName": "CrowdStrike Holdings, Inc.",
-      "price": 271.62,
-      "changePct": 13.5298,
-      "change": 32.37,
-      "volume": 22982907,
-      "marketCap": 279930634240
-    },
-    {
-      "symbol": "QBTS",
-      "shortName": "D-Wave Quantum Inc.",
-      "price": 10.64,
-      "changePct": 13.4328,
-      "change": 1.26,
-      "volume": 57505877,
-      "marketCap": 4043870464
-    },
-    {
-      "symbol": "NET",
-      "shortName": "Cloudflare, Inc.",
-      "price": 373.65,
-      "changePct": 13.2341,
-      "change": 43.67,
-      "volume": 9904817,
-      "marketCap": 133913264128
-    },
-    {
-      "symbol": "MAAS",
-      "shortName": "Maase Inc.",
-      "price": 14.47,
-      "changePct": 12.7825,
-      "change": 1.64,
-      "volume": 133390,
-      "marketCap": 6398928896
-    },
-    {
-      "symbol": "SAIC",
-      "shortName": "Science Applications Internatio",
-      "price": 169.18,
-      "changePct": 12.7791,
-      "change": 19.17,
-      "volume": 1748874,
-      "marketCap": 7088241664
-    },
-    {
-      "symbol": "SNDK",
-      "shortName": "Sandisk Corporation",
-      "price": 101.12,
-      "changePct": 12.2682,
-      "change": 11.05,
-      "volume": 146936587,
-      "marketCap": 115106406400
-    },
-    {
-      "symbol": "NBIS",
-      "shortName": "Nebius Group N.V.",
-      "price": 114.85,
-      "changePct": 12.2459,
-      "change": 12.53,
-      "volume": 30168695,
-      "marketCap": 33639839744
-    },
-    {
-      "symbol": "TENB",
-      "shortName": "Tenable Holdings, Inc.",
-      "price": 55.97,
-      "changePct": 12.1868,
-      "change": 6.08,
-      "volume": 7832866,
-      "marketCap": 5849291776
-    },
-    {
-      "symbol": "BAH",
-      "shortName": "Booz Allen Hamilton Holding Cor",
-      "price": 98.06,
-      "changePct": 11.3432,
-      "change": 9.99,
-      "volume": 3847748,
-      "marketCap": 11630174208
-    },
-    {
-      "symbol": "FTNT",
-      "shortName": "Fortinet, Inc.",
-      "price": 164.58,
-      "changePct": 11.3231,
-      "change": 16.74,
-      "volume": 10483512,
-      "marketCap": 120918532096
-    },
-    {
-      "symbol": "ENTG",
-      "shortName": "Entegris, Inc.",
-      "price": 170.78,
-      "changePct": 11.1342,
-      "change": 17.11,
-      "volume": 4282805,
-      "marketCap": 26095183872
-    },
-    {
-      "symbol": "OKTA",
-      "shortName": "Okta, Inc.",
-      "price": 232.17,
-      "changePct": 10.3784,
-      "change": 21.83,
-      "volume": 6008026,
-      "marketCap": 40621563904
-    }
-  ],
-  "losers": [
-    {
-      "symbol": "VSXY",
-      "shortName": "Victorias Secret & Co.",
-      "price": 69.26,
-      "changePct": -28.3245,
-      "change": -27.37,
-      "volume": 12995549,
-      "marketCap": 5524457472
-    },
-    {
-      "symbol": "DXCM",
-      "shortName": "DexCom, Inc.",
-      "price": 71.54,
-      "changePct": -15.9243,
-      "change": -13.55,
-      "volume": 17611175,
-      "marketCap": 26680907776
-    },
-    {
-      "symbol": "MSTR",
-      "shortName": "Strategy Inc",
-      "price": 70.96,
-      "changePct": -15.4936,
-      "change": -13.01,
-      "volume": 94753225,
-      "marketCap": 30208593920
-    },
-    {
-      "symbol": "BLSH",
-      "shortName": "Bullish",
-      "price": 17.38,
-      "changePct": -12.6633,
-      "change": -2.52,
-      "volume": 3376023,
-      "marketCap": 2635648256
-    },
-    {
-      "symbol": "HRL",
-      "shortName": "Hormel Foods Corporation",
-      "price": 19.51,
-      "changePct": -11.5995,
-      "change": -2.56,
-      "volume": 22472746,
-      "marketCap": 10737343488
-    },
-    {
-      "symbol": "COIN",
-      "shortName": "Coinbase Global, Inc.",
-      "price": 97.38,
-      "changePct": -9.91675,
-      "change": -10.72,
-      "volume": 24885690,
-      "marketCap": 25782661120
-    },
-    {
-      "symbol": "CRCL",
-      "shortName": "Circle Internet Group, Inc.",
-      "price": 45.61,
-      "changePct": -9.48601,
-      "change": -4.78,
-      "volume": 23939174,
-      "marketCap": 11701387264
-    },
-    {
-      "symbol": "MARA",
-      "shortName": "MARA Holdings, Inc.",
-      "price": 5.82,
-      "changePct": -8.92018,
-      "change": -0.57,
-      "volume": 49374389,
-      "marketCap": 2254705408
+      "symbol": "S",
+      "shortName": "SentinelOne, Inc.",
+      "price": 30.65,
+      "changePct": 15.3122635,
+      "change": 4.0699997,
+      "volume": 17493932,
+      "marketCap": 10667705344
     },
     {
       "symbol": "TTAN",
       "shortName": "ServiceTitan, Inc.",
-      "price": 71.32,
-      "changePct": -8.87952,
-      "change": -6.95,
-      "volume": 2946123,
-      "marketCap": 6880091136
+      "price": 80.805,
+      "changePct": 13.299215,
+      "change": 9.485001,
+      "volume": 786122,
+      "marketCap": 7795088896
     },
     {
-      "symbol": "CGON",
-      "shortName": "CG Oncology, Inc.",
-      "price": 85.69,
-      "changePct": -8.54855,
-      "change": -8.00999,
-      "volume": 3894656,
-      "marketCap": 7653737984
+      "symbol": "VSXY",
+      "shortName": "Victorias Secret & Co.",
+      "price": 76.395,
+      "changePct": 10.301753,
+      "change": 7.1349945,
+      "volume": 2055989,
+      "marketCap": 6101505024
     },
     {
-      "symbol": "DOO",
-      "shortName": "BRP Inc.",
-      "price": 56.82,
-      "changePct": -8.35484,
-      "change": -5.18,
-      "volume": 756000,
-      "marketCap": 4042760192
+      "symbol": "PLSE",
+      "shortName": "Pulse Biosciences, Inc",
+      "price": 51.325,
+      "changePct": 7.9163146,
+      "change": 3.7649994,
+      "volume": 100614,
+      "marketCap": 3774898688
     },
     {
-      "symbol": "NLST",
-      "shortName": "Netlist, Inc. Common Stock",
-      "price": 5.36,
-      "changePct": -7.4265947,
-      "change": -0.42999983,
-      "volume": 1809139,
-      "marketCap": 2079902976
+      "symbol": "QNT",
+      "shortName": "Quantinuum Inc.",
+      "price": 60.47,
+      "changePct": 7.693677,
+      "change": 4.3199997,
+      "volume": 3083749,
+      "marketCap": 16199564288
     },
     {
-      "symbol": "DSGX",
-      "shortName": "The Descartes Systems Group Inc",
-      "price": 88.17,
-      "changePct": -7.29682,
-      "change": -6.94,
-      "volume": 1472033,
-      "marketCap": 7542815744
+      "symbol": "DUOL",
+      "shortName": "Duolingo, Inc.",
+      "price": 167.89,
+      "changePct": 7.6355968,
+      "change": 11.910004,
+      "volume": 535172,
+      "marketCap": 7920758272
     },
     {
-      "symbol": "CUBI",
-      "shortName": "Customers Bancorp, Inc",
-      "price": 73.42,
-      "changePct": -7.20425,
-      "change": -5.7,
-      "volume": 1128640,
-      "marketCap": 2448736000
+      "symbol": "DFTX",
+      "shortName": "Definium Therapeutics, Inc.",
+      "price": 36.06,
+      "changePct": 7.577568,
+      "change": 2.540001,
+      "volume": 508301,
+      "marketCap": 4936611840
     },
     {
-      "symbol": "ABVX",
-      "shortName": "Abivax SA",
-      "price": 80.06,
-      "changePct": -7.15529,
-      "change": -6.17001,
-      "volume": 2408863,
-      "marketCap": 7009990656
+      "symbol": "HRB",
+      "shortName": "H&R Block, Inc.",
+      "price": 50.115,
+      "changePct": 7.2666965,
+      "change": 3.3950005,
+      "volume": 920836,
+      "marketCap": 6091633664
     },
     {
-      "symbol": "UNF",
-      "shortName": "Unifirst Corporation",
-      "price": 200.9,
-      "changePct": -7.06389,
-      "change": -15.27,
-      "volume": 698444,
-      "marketCap": 3633801216
+      "symbol": "TTD",
+      "shortName": "The Trade Desk, Inc.",
+      "price": 15.785,
+      "changePct": 6.7997303,
+      "change": 1.0050001,
+      "volume": 16223125,
+      "marketCap": 7464534016
     },
     {
-      "symbol": "BHVN",
-      "shortName": "Biohaven Ltd.",
-      "price": 14.44,
-      "changePct": -6.77857,
-      "change": -1.05,
-      "volume": 2090096,
-      "marketCap": 2181288704
+      "symbol": "ASAN",
+      "shortName": "Asana, Inc.",
+      "price": 9.445,
+      "changePct": 6.4825234,
+      "change": 0.5749998,
+      "volume": 1282445,
+      "marketCap": 2186087936
     },
     {
-      "symbol": "NCNO",
-      "shortName": "nCino, Inc.",
-      "price": 19.16,
-      "changePct": -6.67317,
-      "change": -1.37,
-      "volume": 3277753,
-      "marketCap": 2019215360
+      "symbol": "ULTA",
+      "shortName": "Ulta Beauty, Inc.",
+      "price": 677.0,
+      "changePct": 6.3712764,
+      "change": 40.549988,
+      "volume": 452115,
+      "marketCap": 28946808832
     },
     {
-      "symbol": "MUR",
-      "shortName": "Murphy Oil Corporation",
-      "price": 31.14,
-      "changePct": -6.54262,
-      "change": -2.18,
-      "volume": 2107710,
-      "marketCap": 4463905280
+      "symbol": "INTU",
+      "shortName": "Intuit Inc.",
+      "price": 289.77,
+      "changePct": 6.3337045,
+      "change": 17.25998,
+      "volume": 1911073,
+      "marketCap": 76345516032
     },
     {
-      "symbol": "CPRT",
-      "shortName": "Copart, Inc.",
-      "price": 27.77,
-      "changePct": -6.37222,
-      "change": -1.89,
-      "volume": 14964396,
-      "marketCap": 25725517824
+      "symbol": "ETON",
+      "shortName": "Eton Pharmaceuticals, Inc.",
+      "price": 71.695,
+      "changePct": 6.2305555,
+      "change": 4.205002,
+      "volume": 652207,
+      "marketCap": 2067842688
     },
     {
-      "symbol": "PURR",
-      "shortName": "Hyperliquid Strategies Inc",
-      "price": 7.51,
-      "changePct": -6.3591,
-      "change": -0.51,
-      "volume": 17942867,
-      "marketCap": 2080335488
+      "symbol": "FTNT",
+      "shortName": "Fortinet, Inc.",
+      "price": 174.75,
+      "changePct": 6.1793647,
+      "change": 10.169998,
+      "volume": 2704877,
+      "marketCap": 128390529024
     },
     {
-      "symbol": "BMNR",
-      "shortName": "BitMine Immersion Technologies,",
-      "price": 13.17,
-      "changePct": -6.19658,
-      "change": -0.87,
-      "volume": 61065912,
-      "marketCap": 8250359808
+      "symbol": "BOX",
+      "shortName": "Box, Inc.",
+      "price": 50.95,
+      "changePct": 6.1237297,
+      "change": 2.9400024,
+      "volume": 1117427,
+      "marketCap": 7041978368
     },
     {
-      "symbol": "NTRA",
-      "shortName": "Natera, Inc.",
-      "price": 304.78,
-      "changePct": -6.07126,
-      "change": -19.7,
-      "volume": 1956925,
-      "marketCap": 44194480128
+      "symbol": "WK",
+      "shortName": "Workiva Inc.",
+      "price": 71.84,
+      "changePct": 6.0838675,
+      "change": 4.119995,
+      "volume": 126458,
+      "marketCap": 3915465728
     },
     {
-      "symbol": "APA",
-      "shortName": "APA Corporation",
-      "price": 45.2,
-      "changePct": -5.87255,
-      "change": -2.82,
-      "volume": 5416160,
-      "marketCap": 15176171520
+      "symbol": "IDCC",
+      "shortName": "InterDigital, Inc.",
+      "price": 276.705,
+      "changePct": 5.936054,
+      "change": 15.504974,
+      "volume": 141439,
+      "marketCap": 7126050304
     },
     {
-      "symbol": "FNF",
-      "shortName": "Fidelity National Financial, In",
-      "price": 42.74,
-      "changePct": -5.77601,
-      "change": -2.62,
-      "volume": 2659328,
-      "marketCap": 11462561792
+      "symbol": "LEGN",
+      "shortName": "Legend Biotech Corporation",
+      "price": 19.57,
+      "changePct": 5.898269,
+      "change": 1.0900002,
+      "volume": 1036764,
+      "marketCap": 3795973632
+    },
+    {
+      "symbol": "AMC",
+      "shortName": "AMC Entertainment Holdings, Inc",
+      "price": 3.2377,
+      "changePct": 5.807191,
+      "change": 0.17770004,
+      "volume": 10251481,
+      "marketCap": 2889986048
+    },
+    {
+      "symbol": "SNOW",
+      "shortName": "Snowflake Inc.",
+      "price": 299.5909,
+      "changePct": 5.634825,
+      "change": 15.9809265,
+      "volume": 3492225,
+      "marketCap": 105695674368
+    },
+    {
+      "symbol": "INTA",
+      "shortName": "Intapp, Inc.",
+      "price": 48.325,
+      "changePct": 5.490066,
+      "change": 2.5149994,
+      "volume": 247827,
+      "marketCap": 3704177920
+    },
+    {
+      "symbol": "BHC",
+      "shortName": "Bausch Health Companies Inc.",
+      "price": 9.333,
+      "changePct": 5.219846,
+      "change": 0.4630003,
+      "volume": 1815512,
+      "marketCap": 3493031424
+    },
+    {
+      "symbol": "VC",
+      "shortName": "Visteon Corporation",
+      "price": 96.52,
+      "changePct": 5.210376,
+      "change": 4.779999,
+      "volume": 234680,
+      "marketCap": 2384809984
     }
   ],
-  "actives": [
+  "losers": [
     {
-      "symbol": "RKT",
-      "shortName": "Rocket Companies, Inc.",
-      "price": 14.9,
-      "changePct": -4.36457,
-      "change": -0.68,
-      "volume": 271524941,
-      "marketCap": 42284654592
+      "symbol": "FRHC",
+      "shortName": "Freedom Holding Corp.",
+      "price": 126.0164,
+      "changePct": -28.244844,
+      "change": -49.603592,
+      "volume": 1014943,
+      "marketCap": 8040450560
     },
     {
-      "symbol": "NVDA",
-      "shortName": "NVIDIA Corporation",
-      "price": 150.57,
-      "changePct": -0.757971,
-      "change": -1.14999,
-      "volume": 262985282,
-      "marketCap": 3635813810176
+      "symbol": "CBRS",
+      "shortName": "Cerebras Systems Inc.",
+      "price": 108.6303,
+      "changePct": -15.152461,
+      "change": -19.399696,
+      "volume": 7256779,
+      "marketCap": 26397528064
     },
     {
-      "symbol": "ANT",
-      "shortName": "Anthropic, PBC",
-      "price": 121.04,
-      "changePct": 8.28413,
-      "change": 9.26,
-      "volume": 177087870,
-      "marketCap": 1617898504192
+      "symbol": "WULF",
+      "shortName": "TeraWulf Inc.",
+      "price": 11.245,
+      "changePct": -12.829455,
+      "change": -1.6549997,
+      "volume": 29443642,
+      "marketCap": 5639610368
     },
     {
-      "symbol": "SNDK",
-      "shortName": "Sandisk Corporation",
-      "price": 101.12,
-      "changePct": 12.2682,
-      "change": 11.05,
-      "volume": 146936587,
-      "marketCap": 115106406400
+      "symbol": "NBIS",
+      "shortName": "Nebius Group N.V.",
+      "price": 102.3,
+      "changePct": -10.927293,
+      "change": -12.549995,
+      "volume": 15392452,
+      "marketCap": 29963917312
     },
     {
-      "symbol": "INTC",
-      "shortName": "Intel Corporation",
-      "price": 63.06,
-      "changePct": 4.23141,
-      "change": 2.56,
-      "volume": 100480231,
-      "marketCap": 335163883520
+      "symbol": "CRWV",
+      "shortName": "CoreWeave, Inc.",
+      "price": 48.7401,
+      "changePct": -10.765101,
+      "change": -5.879898,
+      "volume": 28431749,
+      "marketCap": 27105622016
     },
     {
-      "symbol": "MSTR",
-      "shortName": "Strategy Inc",
-      "price": 70.96,
-      "changePct": -15.4936,
-      "change": -13.01,
-      "volume": 94753225,
-      "marketCap": 30208593920
-    },
-    {
-      "symbol": "IONQ",
-      "shortName": "IonQ, Inc.",
-      "price": 34.64,
-      "changePct": 20.3195,
-      "change": 5.85,
-      "volume": 81799464,
-      "marketCap": 16034228224
+      "symbol": "CLS",
+      "shortName": "Celestica, Inc.",
+      "price": 206.01,
+      "changePct": -10.504369,
+      "change": -24.180008,
+      "volume": 1412040,
+      "marketCap": 25980293120
     },
     {
       "symbol": "IREN",
       "shortName": "IREN LIMITED",
-      "price": 16.3,
-      "changePct": 0.245996,
-      "change": 0.039999,
-      "volume": 76420507,
-      "marketCap": 6917024768
+      "price": 14.5882,
+      "changePct": -10.5039015,
+      "change": -1.7117996,
+      "volume": 41418683,
+      "marketCap": 6190609920
     },
     {
-      "symbol": "AES",
-      "shortName": "The AES Corporation",
-      "price": 15.04,
-      "changePct": 0.0,
-      "change": 0.0,
-      "volume": 74496917,
-      "marketCap": 10732012544
+      "symbol": "TTMI",
+      "shortName": "TTM Technologies, Inc.",
+      "price": 66.325,
+      "changePct": -9.737351,
+      "change": -7.1550064,
+      "volume": 879970,
+      "marketCap": 6989030912
     },
     {
-      "symbol": "NU",
-      "shortName": "Nu Holdings Ltd.",
-      "price": 12.16,
-      "changePct": -2.72,
-      "change": -0.34,
-      "volume": 73140541,
-      "marketCap": 58836574208
+      "symbol": "AAOI",
+      "shortName": "Applied Optoelectronics, Inc.",
+      "price": 39.49,
+      "changePct": -9.695856,
+      "change": -4.239998,
+      "volume": 4961122,
+      "marketCap": 3584566784
     },
     {
-      "symbol": "SPCX",
-      "shortName": "Space Exploration Technologies ",
-      "price": 138.74,
-      "changePct": -0.807886,
-      "change": -1.12999,
-      "volume": 67577413,
-      "marketCap": 1884236939264
+      "symbol": "LGN",
+      "shortName": "Legence Corp.",
+      "price": 34.965,
+      "changePct": -9.604446,
+      "change": -3.7150002,
+      "volume": 188637,
+      "marketCap": 5424613376
     },
     {
-      "symbol": "RIG",
-      "shortName": "Transocean Ltd (Switzerland)",
-      "price": 4.89,
-      "changePct": -2.2,
-      "change": -0.11,
-      "volume": 66325653,
-      "marketCap": 10635368448
+      "symbol": "ARM",
+      "shortName": "Arm Holdings plc",
+      "price": 162.48,
+      "changePct": -9.547408,
+      "change": -17.15001,
+      "volume": 3891505,
+      "marketCap": 173853589504
     },
     {
-      "symbol": "F",
-      "shortName": "Ford Motor Company",
-      "price": 11.32,
-      "changePct": -1.30776,
-      "change": -0.150001,
-      "volume": 66205501,
-      "marketCap": 45203222528
+      "symbol": "GLXY",
+      "shortName": "Galaxy Digital Inc.",
+      "price": 10.6837,
+      "changePct": -9.306453,
+      "change": -1.0963001,
+      "volume": 4985601,
+      "marketCap": 4121097728
     },
     {
-      "symbol": "NOK",
-      "shortName": "Nokia Corporation Sponsored",
-      "price": 8.24,
-      "changePct": 3.25814,
-      "change": 0.26,
-      "volume": 64238295,
-      "marketCap": 46629629952
+      "symbol": "VICR",
+      "shortName": "Vicor Corporation",
+      "price": 143.24,
+      "changePct": -8.758519,
+      "change": -13.75,
+      "volume": 440753,
+      "marketCap": 6610325504
     },
     {
-      "symbol": "PATH",
-      "shortName": "UiPath, Inc.",
-      "price": 11.41,
-      "changePct": -4.11765,
-      "change": -0.49,
-      "volume": 61444922,
-      "marketCap": 5946383360
+      "symbol": "CRDO",
+      "shortName": "Credo Technology Group Holding ",
+      "price": 103.81,
+      "changePct": -8.5777235,
+      "change": -9.7400055,
+      "volume": 2901189,
+      "marketCap": 19629637632
     },
     {
-      "symbol": "BMNR",
-      "shortName": "BitMine Immersion Technologies,",
-      "price": 13.17,
-      "changePct": -6.19658,
-      "change": -0.87,
-      "volume": 61065912,
-      "marketCap": 8250359808
+      "symbol": "AXTI",
+      "shortName": "AXT Inc",
+      "price": 37.84,
+      "changePct": -8.53275,
+      "change": -3.5299988,
+      "volume": 3931254,
+      "marketCap": 2486933760
     },
     {
-      "symbol": "RGTI",
-      "shortName": "Rigetti Computing, Inc.",
-      "price": 12.03,
-      "changePct": 16.1197,
-      "change": 1.67,
-      "volume": 60626121,
-      "marketCap": 4123679488
+      "symbol": "STRL",
+      "shortName": "Sterling Infrastructure, Inc.",
+      "price": 297.465,
+      "changePct": -8.494829,
+      "change": -27.61499,
+      "volume": 329174,
+      "marketCap": 9073436672
     },
     {
-      "symbol": "CIFR",
-      "shortName": "Cipher Digital Inc.",
-      "price": 7.39,
-      "changePct": 4.97159,
-      "change": 0.35,
-      "volume": 60435236,
-      "marketCap": 3372538112
+      "symbol": "ORCL",
+      "shortName": "Oracle Corporation",
+      "price": 98.68,
+      "changePct": -8.36661,
+      "change": -9.010002,
+      "volume": 24681137,
+      "marketCap": 307655442432
     },
     {
-      "symbol": "NIO",
-      "shortName": "NIO Inc.",
-      "price": 2.5,
-      "changePct": -0.79365,
-      "change": -0.02,
-      "volume": 60066041,
-      "marketCap": 6264167424
+      "symbol": "APLD",
+      "shortName": "Applied Digital Corporation",
+      "price": 14.82,
+      "changePct": -8.348796,
+      "change": -1.3500004,
+      "volume": 12229459,
+      "marketCap": 4481377280
     },
     {
-      "symbol": "AAL",
-      "shortName": "American Airlines Group, Inc.",
-      "price": 12.55,
-      "changePct": 0.803216,
-      "change": 0.1,
-      "volume": 59777472,
-      "marketCap": 8315861504
+      "symbol": "FN",
+      "shortName": "Fabrinet",
+      "price": 332.115,
+      "changePct": -7.9784474,
+      "change": -28.795013,
+      "volume": 270183,
+      "marketCap": 11862322176
     },
     {
-      "symbol": "QBTS",
-      "shortName": "D-Wave Quantum Inc.",
-      "price": 10.64,
-      "changePct": 13.4328,
-      "change": 1.26,
-      "volume": 57505877,
-      "marketCap": 4043870464
+      "symbol": "AMD",
+      "shortName": "Advanced Micro Devices, Inc.",
+      "price": 451.73,
+      "changePct": -7.9023223,
+      "change": -38.758392,
+      "volume": 14581214,
+      "marketCap": 747642814464
     },
     {
-      "symbol": "GRAB",
-      "shortName": "Grab Holdings Limited",
-      "price": 2.83,
-      "changePct": -1.04895,
-      "change": -0.03,
-      "volume": 53855720,
-      "marketCap": 11424709632
-    },
-    {
-      "symbol": "STLA",
-      "shortName": "Stellantis N.V.",
-      "price": 3.5,
-      "changePct": -3.84616,
-      "change": -0.14,
-      "volume": 53693922,
-      "marketCap": 10166087680
-    },
-    {
-      "symbol": "HL",
-      "shortName": "Hecla Mining Company",
-      "price": 12.89,
-      "changePct": 2.54575,
-      "change": 0.320001,
-      "volume": 50365324,
-      "marketCap": 8659210240
+      "symbol": "NVDA",
+      "shortName": "NVIDIA Corporation",
+      "price": 138.86,
+      "changePct": -7.777118,
+      "change": -11.710007,
+      "volume": 175972420,
+      "marketCap": 3353052446720
     },
     {
       "symbol": "MARA",
       "shortName": "MARA Holdings, Inc.",
-      "price": 5.82,
-      "changePct": -8.92018,
-      "change": -0.57,
-      "volume": 49374389,
-      "marketCap": 2254705408
+      "price": 5.375,
+      "changePct": -7.6460505,
+      "change": -0.44500017,
+      "volume": 12985971,
+      "marketCap": 2082309376
+    },
+    {
+      "symbol": "CORZ",
+      "shortName": "Core Scientific, Inc.",
+      "price": 11.675,
+      "changePct": -7.634495,
+      "change": -0.96500015,
+      "volume": 4791658,
+      "marketCap": 3762107648
+    },
+    {
+      "symbol": "TSEM",
+      "shortName": "Tower Semiconductor Ltd.",
+      "price": 134.07,
+      "changePct": -7.61438,
+      "change": -11.049988,
+      "volume": 480198,
+      "marketCap": 15219313664
+    },
+    {
+      "symbol": "ALAB",
+      "shortName": "Astera Labs, Inc.",
+      "price": 201.34,
+      "changePct": -7.429887,
+      "change": -16.160004,
+      "volume": 1856215,
+      "marketCap": 35190624256
+    }
+  ],
+  "actives": [
+    {
+      "symbol": "NVDA",
+      "shortName": "NVIDIA Corporation",
+      "price": 138.86,
+      "changePct": -7.777118,
+      "change": -11.710007,
+      "volume": 175972420,
+      "marketCap": 3353052446720
+    },
+    {
+      "symbol": "ANT",
+      "shortName": "Anthropic, PBC",
+      "price": 119.175,
+      "changePct": -1.5410187,
+      "change": -1.8649979,
+      "volume": 95632299,
+      "marketCap": 1592969658368
+    },
+    {
+      "symbol": "SNDK",
+      "shortName": "Sandisk Corporation",
+      "price": 102.67,
+      "changePct": 1.5328277,
+      "change": 1.5499954,
+      "volume": 78028585,
+      "marketCap": 116870782976
+    },
+    {
+      "symbol": "INTC",
+      "shortName": "Intel Corporation",
+      "price": 59.2358,
+      "changePct": -6.0643826,
+      "change": -3.8241997,
+      "volume": 44227947,
+      "marketCap": 314838286336
+    },
+    {
+      "symbol": "IREN",
+      "shortName": "IREN LIMITED",
+      "price": 14.5882,
+      "changePct": -10.5039015,
+      "change": -1.7117996,
+      "volume": 41418683,
+      "marketCap": 6190609920
+    },
+    {
+      "symbol": "SPCX",
+      "shortName": "Space Exploration Technologies ",
+      "price": 132.275,
+      "changePct": -4.6598034,
+      "change": -6.4650116,
+      "volume": 35669834,
+      "marketCap": 1796435214336
+    },
+    {
+      "symbol": "GRAB",
+      "shortName": "Grab Holdings Limited",
+      "price": 2.795,
+      "changePct": -1.2367438,
+      "change": -0.034999847,
+      "volume": 30508424,
+      "marketCap": 11283415040
+    },
+    {
+      "symbol": "WULF",
+      "shortName": "TeraWulf Inc.",
+      "price": 11.245,
+      "changePct": -12.829455,
+      "change": -1.6549997,
+      "volume": 29443642,
+      "marketCap": 5639610368
+    },
+    {
+      "symbol": "CRWV",
+      "shortName": "CoreWeave, Inc.",
+      "price": 48.7401,
+      "changePct": -10.765101,
+      "change": -5.879898,
+      "volume": 28431749,
+      "marketCap": 27105622016
+    },
+    {
+      "symbol": "ORCL",
+      "shortName": "Oracle Corporation",
+      "price": 98.68,
+      "changePct": -8.36661,
+      "change": -9.010002,
+      "volume": 24681137,
+      "marketCap": 307655442432
+    },
+    {
+      "symbol": "NOK",
+      "shortName": "Nokia Corporation Sponsored",
+      "price": 7.94,
+      "changePct": -3.6407733,
+      "change": -0.2999997,
+      "volume": 24034276,
+      "marketCap": 44931952640
+    },
+    {
+      "symbol": "F",
+      "shortName": "Ford Motor Company",
+      "price": 11.795,
+      "changePct": 4.1970806,
+      "change": 0.47500038,
+      "volume": 23995991,
+      "marketCap": 47100002304
+    },
+    {
+      "symbol": "PATH",
+      "shortName": "UiPath, Inc.",
+      "price": 10.69,
+      "changePct": -6.310257,
+      "change": -0.72000027,
+      "volume": 23888818,
+      "marketCap": 5571151360
+    },
+    {
+      "symbol": "MSTR",
+      "shortName": "Strategy Inc",
+      "price": 66.4699,
+      "changePct": -6.330768,
+      "change": -4.490097,
+      "volume": 23461755,
+      "marketCap": 28297101312
+    },
+    {
+      "symbol": "NIO",
+      "shortName": "NIO Inc.",
+      "price": 2.44,
+      "changePct": -2.4028811,
+      "change": -0.059999943,
+      "volume": 23314289,
+      "marketCap": 6113827840
+    },
+    {
+      "symbol": "STLA",
+      "shortName": "Stellantis N.V.",
+      "price": 3.435,
+      "changePct": -1.8571445,
+      "change": -0.06500006,
+      "volume": 22791678,
+      "marketCap": 9977288704
+    },
+    {
+      "symbol": "IONQ",
+      "shortName": "IonQ, Inc.",
+      "price": 35.32,
+      "changePct": 1.9630494,
+      "change": 0.6800003,
+      "volume": 22686111,
+      "marketCap": 16348988416
+    },
+    {
+      "symbol": "AAL",
+      "shortName": "American Airlines Group, Inc.",
+      "price": 12.33,
+      "changePct": -1.7529901,
+      "change": -0.22000027,
+      "volume": 22113970,
+      "marketCap": 8170085376
+    },
+    {
+      "symbol": "CIFR",
+      "shortName": "Cipher Digital Inc.",
+      "price": 6.985,
+      "changePct": -5.4803753,
+      "change": -0.40499973,
+      "volume": 22082722,
+      "marketCap": 3187710464
+    },
+    {
+      "symbol": "DV",
+      "shortName": "DoubleVerify Holdings, Inc.",
+      "price": 13.62,
+      "changePct": 0.0,
+      "change": 0.0,
+      "volume": 21190937,
+      "marketCap": 2127595648
+    },
+    {
+      "symbol": "BMNR",
+      "shortName": "BitMine Immersion Technologies,",
+      "price": 12.43,
+      "changePct": -5.618829,
+      "change": -0.7399998,
+      "volume": 20027339,
+      "marketCap": 7786786304
+    },
+    {
+      "symbol": "RKT",
+      "shortName": "Rocket Companies, Inc.",
+      "price": 15.065,
+      "changePct": 1.1073823,
+      "change": 0.16499996,
+      "volume": 18853191,
+      "marketCap": 42752909312
+    },
+    {
+      "symbol": "SOFI",
+      "shortName": "SoFi Technologies, Inc.",
+      "price": 13.065,
+      "changePct": -3.0786347,
+      "change": -0.41499996,
+      "volume": 18566971,
+      "marketCap": 16956283904
+    },
+    {
+      "symbol": "S",
+      "shortName": "SentinelOne, Inc.",
+      "price": 30.65,
+      "changePct": 15.3122635,
+      "change": 4.0699997,
+      "volume": 17493932,
+      "marketCap": 10667705344
+    },
+    {
+      "symbol": "MU",
+      "shortName": "Micron Technology, Inc.",
+      "price": 730.14,
+      "changePct": -4.0677915,
+      "change": -30.95996,
+      "volume": 16844254,
+      "marketCap": 828660908032
     }
   ],
   "preGainers": [],
   "preLosers": [],
   "preActives": [],
-  "postGainers": [
-    {
-      "symbol": "SNDK",
-      "shortName": "Sandisk Corporation",
-      "price": 106.99,
-      "changePct": 5.8049793,
-      "change": 5.869995,
-      "volume": 146936587,
-      "marketCap": 115106406400
-    },
-    {
-      "symbol": "DOCU",
-      "shortName": "DocuSign, Inc.",
-      "price": 79.88,
-      "changePct": 4.118869,
-      "change": 3.159996,
-      "volume": 7119819,
-      "marketCap": 14339155968
-    },
-    {
-      "symbol": "PURR",
-      "shortName": "Hyperliquid Strategies Inc",
-      "price": 7.77,
-      "changePct": 3.462047,
-      "change": 0.25999975,
-      "volume": 17942867,
-      "marketCap": 2080335488
-    },
-    {
-      "symbol": "CGON",
-      "shortName": "CG Oncology, Inc.",
-      "price": 88.5952,
-      "changePct": 3.3903573,
-      "change": 2.9051971,
-      "volume": 3894656,
-      "marketCap": 7653737984
-    },
-    {
-      "symbol": "SKHY",
-      "shortName": "SK hynix Inc.",
-      "price": 144.3026,
-      "changePct": 2.76499,
-      "change": 3.8825989,
-      "volume": 17274730,
-      "marketCap": 990204329984
-    },
-    {
-      "symbol": "IREN",
-      "shortName": "IREN LIMITED",
-      "price": 16.7,
-      "changePct": 2.4539971,
-      "change": 0.40000153,
-      "volume": 76420507,
-      "marketCap": 6917024768
-    },
-    {
-      "symbol": "CUBI",
-      "shortName": "Customers Bancorp, Inc",
-      "price": 75.0,
-      "changePct": 2.1520047,
-      "change": 1.5800018,
-      "volume": 1128640,
-      "marketCap": 2448736000
-    },
-    {
-      "symbol": "GLXY",
-      "shortName": "Galaxy Digital Inc.",
-      "price": 12.03,
-      "changePct": 2.122241,
-      "change": 0.25,
-      "volume": 12819216,
-      "marketCap": 4543981056
-    },
-    {
-      "symbol": "MU",
-      "shortName": "Micron Technology, Inc.",
-      "price": 776.7601,
-      "changePct": 2.057561,
-      "change": 15.660095,
-      "volume": 34335031,
-      "marketCap": 863798427648
-    },
-    {
-      "symbol": "LYCA",
-      "shortName": "Lycia Therapeutics, Inc.",
-      "price": 43.81,
-      "changePct": 1.9785901,
-      "change": 0.8500023,
-      "volume": 542374,
-      "marketCap": 2477956864
-    },
-    {
-      "symbol": "ANT",
-      "shortName": "Anthropic, PBC",
-      "price": 123.3475,
-      "changePct": 1.9063969,
-      "change": 2.3075027,
-      "volume": 177087870,
-      "marketCap": 1617898504192
-    },
-    {
-      "symbol": "NOG",
-      "shortName": "Northern Oil and Gas, Inc.",
-      "price": 22.641,
-      "changePct": 1.7115926,
-      "change": 0.38100052,
-      "volume": 1982618,
-      "marketCap": 2357271808
-    },
-    {
-      "symbol": "RMBS",
-      "shortName": "Rambus, Inc.",
-      "price": 85.5,
-      "changePct": 1.7009639,
-      "change": 1.4300003,
-      "volume": 3526076,
-      "marketCap": 9003558912
-    },
-    {
-      "symbol": "NTCT",
-      "shortName": "NetScout Systems, Inc.",
-      "price": 37.2899,
-      "changePct": 1.6627629,
-      "change": 0.6099014,
-      "volume": 701071,
-      "marketCap": 2606758912
-    },
-    {
-      "symbol": "HUT",
-      "shortName": "Hut 8 Corp.",
-      "price": 65.2512,
-      "changePct": 1.5582845,
-      "change": 1.0011978,
-      "volume": 5638348,
-      "marketCap": 7712412672
-    },
-    {
-      "symbol": "MSTR",
-      "shortName": "Strategy Inc",
-      "price": 71.98,
-      "changePct": 1.4374356,
-      "change": 1.0200043,
-      "volume": 94753225,
-      "marketCap": 30208593920
-    },
-    {
-      "symbol": "STOK",
-      "shortName": "Stoke Therapeutics, Inc.",
-      "price": 36.79,
-      "changePct": 1.433693,
-      "change": 0.52000046,
-      "volume": 1115134,
-      "marketCap": 2372285440
-    },
-    {
-      "symbol": "PANW",
-      "shortName": "Palo Alto Networks, Inc.",
-      "price": 468.1719,
-      "changePct": 1.3556541,
-      "change": 6.261902,
-      "volume": 19994500,
-      "marketCap": 379228127232
-    },
-    {
-      "symbol": "EC",
-      "shortName": "Ecopetrol S.A.",
-      "price": 13.11,
-      "changePct": 1.3137565,
-      "change": 0.17000008,
-      "volume": 1919983,
-      "marketCap": 26602500096
-    },
-    {
-      "symbol": "NBIS",
-      "shortName": "Nebius Group N.V.",
-      "price": 116.2983,
-      "changePct": 1.2610389,
-      "change": 1.4483032,
-      "volume": 30168695,
-      "marketCap": 33639839744
-    },
-    {
-      "symbol": "CRWV",
-      "shortName": "CoreWeave, Inc.",
-      "price": 55.3,
-      "changePct": 1.2449658,
-      "change": 0.6800003,
-      "volume": 46717783,
-      "marketCap": 30375585792
-    },
-    {
-      "symbol": "AXTI",
-      "shortName": "AXT Inc",
-      "price": 41.8664,
-      "changePct": 1.1999099,
-      "change": 0.49640274,
-      "volume": 7076569,
-      "marketCap": 2718933760
-    },
-    {
-      "symbol": "SAIL",
-      "shortName": "SailPoint, Inc.",
-      "price": 27.7849,
-      "changePct": 1.1831813,
-      "change": 0.32490158,
-      "volume": 10168631,
-      "marketCap": 15677232128
-    },
-    {
-      "symbol": "CRWD",
-      "shortName": "CrowdStrike Holdings, Inc.",
-      "price": 274.7925,
-      "changePct": 1.167998,
-      "change": 3.1725159,
-      "volume": 22982907,
-      "marketCap": 279930634240
-    },
-    {
-      "symbol": "FSLY",
-      "shortName": "Fastly, Inc.",
-      "price": 19.4096,
-      "changePct": 1.0390433,
-      "change": 0.19960022,
-      "volume": 5148269,
-      "marketCap": 3096651776
-    }
-  ],
-  "postLosers": [
-    {
-      "symbol": "PATH",
-      "shortName": "UiPath, Inc.",
-      "price": 9.98,
-      "changePct": -12.532868,
-      "change": -1.4300003,
-      "volume": 61444922,
-      "marketCap": 5946383360
-    },
-    {
-      "symbol": "BHVN",
-      "shortName": "Biohaven Ltd.",
-      "price": 14.11,
-      "changePct": -2.2853181,
-      "change": -0.32999992,
-      "volume": 2090096,
-      "marketCap": 2181288704
-    },
-    {
-      "symbol": "TAC",
-      "shortName": "TransAlta Corporation",
-      "price": 14.67,
-      "changePct": -1.4775034,
-      "change": -0.22000027,
-      "volume": 2462648,
-      "marketCap": 4709707264
-    },
-    {
-      "symbol": "TTAN",
-      "shortName": "ServiceTitan, Inc.",
-      "price": 70.477,
-      "changePct": -1.1819999,
-      "change": -0.8430023,
-      "volume": 2946123,
-      "marketCap": 6880091136
-    },
-    {
-      "symbol": "ADI",
-      "shortName": "Analog Devices, Inc.",
-      "price": 362.0858,
-      "changePct": -1.0397195,
-      "change": -3.8042297,
-      "volume": 3977702,
-      "marketCap": 176606478336
-    },
-    {
-      "symbol": "QCOM",
-      "shortName": "QUALCOMM Incorporated",
-      "price": 167.5022,
-      "changePct": -0.90386415,
-      "change": -1.5278015,
-      "volume": 8606222,
-      "marketCap": 180862091264
-    },
-    {
-      "symbol": "VSXY",
-      "shortName": "Victorias Secret & Co.",
-      "price": 68.6415,
-      "changePct": -0.89301145,
-      "change": -0.61849976,
-      "volume": 12995549,
-      "marketCap": 5524457472
-    },
-    {
-      "symbol": "LULU",
-      "shortName": "lululemon athletica inc.",
-      "price": 102.2316,
-      "changePct": -0.88074607,
-      "change": -0.9084015,
-      "volume": 2195800,
-      "marketCap": 11946292224
-    },
-    {
-      "symbol": "ALNY",
-      "shortName": "Alnylam Pharmaceuticals, Inc.",
-      "price": 175.5,
-      "changePct": -0.8138366,
-      "change": -1.4400024,
-      "volume": 4837654,
-      "marketCap": 23698915328
-    },
-    {
-      "symbol": "SHEL",
-      "shortName": "Shell PLC",
-      "price": 97.0,
-      "changePct": -0.7469593,
-      "change": -0.73000336,
-      "volume": 3484286,
-      "marketCap": 274953863168
-    },
-    {
-      "symbol": "MPWR",
-      "shortName": "Monolithic Power Systems, Inc.",
-      "price": 1447.4082,
-      "changePct": -0.73258597,
-      "change": -10.681763,
-      "volume": 735293,
-      "marketCap": 71108132864
-    },
-    {
-      "symbol": "NVDA",
-      "shortName": "NVIDIA Corporation",
-      "price": 149.4951,
-      "changePct": -0.7138908,
-      "change": -1.0749054,
-      "volume": 262985282,
-      "marketCap": 3635813810176
-    },
-    {
-      "symbol": "APP",
-      "shortName": "Applovin Corporation",
-      "price": 398.05,
-      "changePct": -0.6935606,
-      "change": -2.7799988,
-      "volume": 4154324,
-      "marketCap": 132803821568
-    },
-    {
-      "symbol": "EMR",
-      "shortName": "Emerson Electric Company",
-      "price": 168.488,
-      "changePct": -0.59704626,
-      "change": -1.0119934,
-      "volume": 2098470,
-      "marketCap": 92987703296
-    },
-    {
-      "symbol": "PYPL",
-      "shortName": "PayPal Holdings, Inc.",
-      "price": 57.75,
-      "changePct": -0.48250696,
-      "change": -0.27999878,
-      "volume": 8645889,
-      "marketCap": 48203100160
-    },
-    {
-      "symbol": "BMY",
-      "shortName": "Bristol-Myers Squibb Company",
-      "price": 62.8308,
-      "changePct": -0.47394577,
-      "change": -0.29920197,
-      "volume": 8383033,
-      "marketCap": 129043144704
-    },
-    {
-      "symbol": "NLST",
-      "shortName": "Netlist, Inc. Common Stock",
-      "price": 5.3351,
-      "changePct": -0.46455148,
-      "change": -0.02489996,
-      "volume": 1809139,
-      "marketCap": 2079902976
-    },
-    {
-      "symbol": "SNPS",
-      "shortName": "Synopsys, Inc.",
-      "price": 424.0,
-      "changePct": -0.45780307,
-      "change": -1.9500122,
-      "volume": 1481401,
-      "marketCap": 81627627520
-    },
-    {
-      "symbol": "ENTG",
-      "shortName": "Entegris, Inc.",
-      "price": 170.0,
-      "changePct": -0.45672724,
-      "change": -0.7799988,
-      "volume": 4282805,
-      "marketCap": 26095183872
-    },
-    {
-      "symbol": "LFST",
-      "shortName": "LifeStance Health Group, Inc.",
-      "price": 13.7175,
-      "changePct": -0.45355588,
-      "change": -0.0625,
-      "volume": 13238445,
-      "marketCap": 5224546816
-    },
-    {
-      "symbol": "CRM",
-      "shortName": "Salesforce, Inc.",
-      "price": 182.06,
-      "changePct": -0.44838545,
-      "change": -0.8200073,
-      "volume": 25183757,
-      "marketCap": 150510239744
-    },
-    {
-      "symbol": "TSLA",
-      "shortName": "Tesla, Inc.",
-      "price": 422.95,
-      "changePct": -0.4261224,
-      "change": -1.8099976,
-      "volume": 24072209,
-      "marketCap": 1678973468672
-    },
-    {
-      "symbol": "U",
-      "shortName": "Unity Software Inc.",
-      "price": 50.31,
-      "changePct": -0.41567513,
-      "change": -0.20999908,
-      "volume": 11409118,
-      "marketCap": 22422226944
-    },
-    {
-      "symbol": "KLAC",
-      "shortName": "KLA Corporation",
-      "price": 153.66,
-      "changePct": -0.40831527,
-      "change": -0.6299896,
-      "volume": 8606979,
-      "marketCap": 201034072064
-    },
-    {
-      "symbol": "VALE",
-      "shortName": "VALE S.A.",
-      "price": 10.19,
-      "changePct": -0.3910065,
-      "change": -0.03999996,
-      "volume": 21776626,
-      "marketCap": 43536461824
-    }
-  ],
-  "postActives": [
-    {
-      "symbol": "PATH",
-      "shortName": "UiPath, Inc.",
-      "price": 9.98,
-      "changePct": -12.532868,
-      "change": -1.4300003,
-      "volume": 61444922,
-      "marketCap": 5946383360
-    },
-    {
-      "symbol": "SNDK",
-      "shortName": "Sandisk Corporation",
-      "price": 106.99,
-      "changePct": 5.8049793,
-      "change": 5.869995,
-      "volume": 146936587,
-      "marketCap": 115106406400
-    },
-    {
-      "symbol": "DOCU",
-      "shortName": "DocuSign, Inc.",
-      "price": 79.88,
-      "changePct": 4.118869,
-      "change": 3.159996,
-      "volume": 7119819,
-      "marketCap": 14339155968
-    },
-    {
-      "symbol": "PURR",
-      "shortName": "Hyperliquid Strategies Inc",
-      "price": 7.77,
-      "changePct": 3.462047,
-      "change": 0.25999975,
-      "volume": 17942867,
-      "marketCap": 2080335488
-    },
-    {
-      "symbol": "CGON",
-      "shortName": "CG Oncology, Inc.",
-      "price": 88.5952,
-      "changePct": 3.3903573,
-      "change": 2.9051971,
-      "volume": 3894656,
-      "marketCap": 7653737984
-    },
-    {
-      "symbol": "SKHY",
-      "shortName": "SK hynix Inc.",
-      "price": 144.3026,
-      "changePct": 2.76499,
-      "change": 3.8825989,
-      "volume": 17274730,
-      "marketCap": 990204329984
-    },
-    {
-      "symbol": "IREN",
-      "shortName": "IREN LIMITED",
-      "price": 16.7,
-      "changePct": 2.4539971,
-      "change": 0.40000153,
-      "volume": 76420507,
-      "marketCap": 6917024768
-    },
-    {
-      "symbol": "BHVN",
-      "shortName": "Biohaven Ltd.",
-      "price": 14.11,
-      "changePct": -2.2853181,
-      "change": -0.32999992,
-      "volume": 2090096,
-      "marketCap": 2181288704
-    },
-    {
-      "symbol": "CUBI",
-      "shortName": "Customers Bancorp, Inc",
-      "price": 75.0,
-      "changePct": 2.1520047,
-      "change": 1.5800018,
-      "volume": 1128640,
-      "marketCap": 2448736000
-    },
-    {
-      "symbol": "GLXY",
-      "shortName": "Galaxy Digital Inc.",
-      "price": 12.03,
-      "changePct": 2.122241,
-      "change": 0.25,
-      "volume": 12819216,
-      "marketCap": 4543981056
-    },
-    {
-      "symbol": "MU",
-      "shortName": "Micron Technology, Inc.",
-      "price": 776.7601,
-      "changePct": 2.057561,
-      "change": 15.660095,
-      "volume": 34335031,
-      "marketCap": 863798427648
-    },
-    {
-      "symbol": "LYCA",
-      "shortName": "Lycia Therapeutics, Inc.",
-      "price": 43.81,
-      "changePct": 1.9785901,
-      "change": 0.8500023,
-      "volume": 542374,
-      "marketCap": 2477956864
-    },
-    {
-      "symbol": "ANT",
-      "shortName": "Anthropic, PBC",
-      "price": 123.3475,
-      "changePct": 1.9063969,
-      "change": 2.3075027,
-      "volume": 177087870,
-      "marketCap": 1617898504192
-    },
-    {
-      "symbol": "NOG",
-      "shortName": "Northern Oil and Gas, Inc.",
-      "price": 22.641,
-      "changePct": 1.7115926,
-      "change": 0.38100052,
-      "volume": 1982618,
-      "marketCap": 2357271808
-    },
-    {
-      "symbol": "RMBS",
-      "shortName": "Rambus, Inc.",
-      "price": 85.5,
-      "changePct": 1.7009639,
-      "change": 1.4300003,
-      "volume": 3526076,
-      "marketCap": 9003558912
-    },
-    {
-      "symbol": "NTCT",
-      "shortName": "NetScout Systems, Inc.",
-      "price": 37.2899,
-      "changePct": 1.6627629,
-      "change": 0.6099014,
-      "volume": 701071,
-      "marketCap": 2606758912
-    },
-    {
-      "symbol": "HUT",
-      "shortName": "Hut 8 Corp.",
-      "price": 65.2512,
-      "changePct": 1.5582845,
-      "change": 1.0011978,
-      "volume": 5638348,
-      "marketCap": 7712412672
-    },
-    {
-      "symbol": "TAC",
-      "shortName": "TransAlta Corporation",
-      "price": 14.67,
-      "changePct": -1.4775034,
-      "change": -0.22000027,
-      "volume": 2462648,
-      "marketCap": 4709707264
-    },
-    {
-      "symbol": "MSTR",
-      "shortName": "Strategy Inc",
-      "price": 71.98,
-      "changePct": 1.4374356,
-      "change": 1.0200043,
-      "volume": 94753225,
-      "marketCap": 30208593920
-    },
-    {
-      "symbol": "STOK",
-      "shortName": "Stoke Therapeutics, Inc.",
-      "price": 36.79,
-      "changePct": 1.433693,
-      "change": 0.52000046,
-      "volume": 1115134,
-      "marketCap": 2372285440
-    },
-    {
-      "symbol": "PANW",
-      "shortName": "Palo Alto Networks, Inc.",
-      "price": 468.1719,
-      "changePct": 1.3556541,
-      "change": 6.261902,
-      "volume": 19994500,
-      "marketCap": 379228127232
-    },
-    {
-      "symbol": "EC",
-      "shortName": "Ecopetrol S.A.",
-      "price": 13.11,
-      "changePct": 1.3137565,
-      "change": 0.17000008,
-      "volume": 1919983,
-      "marketCap": 26602500096
-    },
-    {
-      "symbol": "NBIS",
-      "shortName": "Nebius Group N.V.",
-      "price": 116.2983,
-      "changePct": 1.2610389,
-      "change": 1.4483032,
-      "volume": 30168695,
-      "marketCap": 33639839744
-    },
-    {
-      "symbol": "CRWV",
-      "shortName": "CoreWeave, Inc.",
-      "price": 55.3,
-      "changePct": 1.2449658,
-      "change": 0.6800003,
-      "volume": 46717783,
-      "marketCap": 30375585792
-    },
-    {
-      "symbol": "AXTI",
-      "shortName": "AXT Inc",
-      "price": 41.8664,
-      "changePct": 1.1999099,
-      "change": 0.49640274,
-      "volume": 7076569,
-      "marketCap": 2718933760
-    }
-  ]
+  "postGainers": [],
+  "postLosers": [],
+  "postActives": []
 }
