@@ -828,6 +828,106 @@
       margin-right: 0.35rem;
     }
     .ov-events strong { color: var(--term-cyan); font-weight: 600; }
+
+    /* ---------- Key Statistics card (live, same quote feed as the chart) ---------- */
+    .ks-card { font-family: 'JetBrains Mono', monospace; }
+    .ks-name {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--term-text);
+      line-height: 1.15;
+      letter-spacing: 0.01em;
+    }
+    .ks-ident {
+      font-size: 0.66rem;
+      color: var(--term-dim);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-top: 0.15rem;
+    }
+    .ks-price-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.25rem 0.7rem;
+      margin-top: 0.55rem;
+    }
+    .ks-price {
+      font-size: 1.9rem;
+      font-weight: 700;
+      color: var(--term-text);
+      line-height: 1;
+    }
+    .ks-price .ks-ccy { font-size: 0.65rem; color: var(--term-dim); font-weight: 500; margin-left: 0.2rem; letter-spacing: 0.08em; }
+    .ks-chg { font-size: 0.95rem; font-weight: 600; }
+    .ks-chg.pos { color: var(--term-green); }
+    .ks-chg.neg { color: var(--term-red); }
+    .ks-state {
+      font-size: 0.6rem;
+      color: var(--term-dim);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      margin-left: auto;
+    }
+    .ks-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--term-dim); display: inline-block; }
+    .ks-dot.live { background: var(--term-green); box-shadow: 0 0 6px var(--term-green); }
+    .ks-dot.ext  { background: var(--term-amber); }
+    .ks-ext { font-size: 0.68rem; color: var(--term-dim); margin-top: 0.3rem; }
+    .ks-ext strong { color: var(--term-text); font-weight: 600; }
+    .ks-ext .pos { color: var(--term-green); }
+    .ks-ext .neg { color: var(--term-red); }
+    .ks-tiles {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.4rem;
+      margin-top: 0.7rem;
+    }
+    @media (min-width: 500px) { .ks-tiles { grid-template-columns: repeat(6, 1fr); } }
+    .ks-tile {
+      background: var(--term-panel-2);
+      border: 1px solid var(--term-border-soft);
+      border-radius: 3px;
+      padding: 0.45rem 0.35rem;
+      text-align: center;
+      min-width: 0;
+    }
+    .ks-tile .kst-label {
+      font-size: 0.56rem;
+      color: var(--term-dim);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .ks-tile .kst-val {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--term-cyan);
+      margin-top: 0.15rem;
+      line-height: 1.1;
+      white-space: nowrap;
+    }
+    .ks-facts {
+      font-size: 0.7rem;
+      color: var(--term-text);
+      margin: 0.65rem 0 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem 1rem;
+    }
+    .ks-facts .ks-f-label {
+      color: var(--term-dim);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.6rem;
+      margin-right: 0.35rem;
+    }
+    .ks-facts strong { color: var(--term-cyan); font-weight: 600; }
+    .ks-note { font-size: 0.58rem; color: var(--term-dim); margin: 0.55rem 0 0; letter-spacing: 0.03em; }
+    body.print-mode .ks-name, body.print-mode .ks-price { color: #1a1a1a !important; }
     .ov-empty {
       color: var(--term-dim);
       font-size: 0.78rem;
@@ -2762,7 +2862,7 @@
         <div class="grid-2col">
           <div class="mkt-col">
             <div class="term-section-label">KEY STATISTICS <span class="sub">— market cap, PE, EPS, sector</span></div>
-            <div class="term-panel"><div id="infoWidgetMount"></div></div>
+            <div class="term-panel"><div id="keyStatsCard" class="analyst-loading">Loading key statistics&hellip;</div></div>
 
             <div class="term-section-label" style="margin-top:0.85rem">OWNERSHIP &amp; EVENTS <span class="sub">— who holds it, when it reports</span></div>
             <div class="term-panel">
@@ -5199,6 +5299,9 @@
             const j = await r.json();
             const q = j && j.quotes && j.quotes[sym];
             if (!q) return;
+            // Same quote paints the Key Statistics card below the chart, so
+            // the two prices can never disagree.
+            try { if (window.__ksPaintQuote) window.__ksPaintQuote(q); } catch (e) { /* card is cosmetic */ }
             // The quote feed can run ahead of the chart feed: Yahoo leaves a
             // just-finished session's daily bar without a close for hours,
             // and /api/history is edge-cached for 15 minutes. When the quote's
@@ -6747,14 +6850,11 @@
       };
       if (launchers[deepTool]) setTimeout(() => launchers[deepTool].click(), 0);
 
-      // 2) Key statistics (Symbol Info widget — market cap, PE, EPS, sector, description)
-      mountTvWidget('infoWidgetMount', 'https://s3.tradingview.com/external-embedding/embed-widget-symbol-info.js', {
-        symbol: tvSymbol,
-        width: '100%',
-        locale: 'en',
-        colorTheme: 'dark',
-        isTransparent: true,
-      });
+      // 2) Key statistics — our own card, painted from the same /api/quote
+      //    the hero chart polls (renderKeyStatsCard below). The TradingView
+      //    Symbol Info widget that used to mount here ran on a 15-minute
+      //    delayed feed, so its price disagreed with the live chart above
+      //    it by whatever the stock had moved in the last quarter hour.
 
       // 3) Financials & Earnings — Yahoo-sourced Key Statistics table
       // renders from /api/analyst.keyStatistics inside renderAnalyst().
@@ -6855,6 +6955,120 @@
       // gracefully for symbols with no analyst coverage (ETFs, indices).
       // -----------------------------------------------------------------
       // ----- Ownership & Events helper (shares the /api/analyst fetch) -----
+      // ----- Key Statistics card -----
+      // Two sources arrive at different times: the live quote (price, change,
+      // market cap, PE, yield, 52W range) from the chart's once-a-minute
+      // /api/quote poll, and the slower company facts (EPS, sector, next
+      // earnings) from /api/analyst. Each caller drops its piece into ksState
+      // and the card redraws from whatever is there.
+      const ksState = { q: null, facts: null, factsLoaded: false };
+      const KS_EXCHANGE = {
+        NMS: 'NASDAQ', NGM: 'NASDAQ', NCM: 'NASDAQ', NYQ: 'NYSE',
+        ASE: 'NYSE American', PCX: 'NYSE Arca', BTS: 'Cboe',
+        PNK: 'OTC', OQB: 'OTC', OQX: 'OTC',
+        SNP: 'S&amp;P index', DJI: 'Dow Jones index', NIM: 'Nasdaq index', CCC: 'Crypto',
+      };
+      function renderKeyStatsCard() {
+        const el = document.getElementById('keyStatsCard');
+        if (!el) return;
+        const q = ksState.q;
+        if (!q) return;                       // keep "Loading…" until the first quote lands
+        const f = ksState.facts || {};
+        const esc = (s) => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+        const fin = (v) => v != null && Number.isFinite(Number(v));
+        const money = (v) => fin(v) ? Number(v).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) : '—';
+        const big = (v) => {
+          if (!fin(v)) return '—';
+          const a = Math.abs(v);
+          if (a >= 1e12) return (v / 1e12).toFixed(2) + 'T';
+          if (a >= 1e9)  return (v / 1e9).toFixed(2) + 'B';
+          if (a >= 1e6)  return (v / 1e6).toFixed(1) + 'M';
+          return Number(v).toLocaleString('en-US');
+        };
+        const ratio = (v) => !fin(v) || v <= 0 ? '—' : (v >= 100 ? Number(v).toFixed(1) : Number(v).toFixed(2));
+        const px = (v) => !fin(v) ? '—' : (v >= 100 ? Math.round(v).toLocaleString('en-US') : Number(v).toFixed(2));
+        const fmtDate = (ts) => ts ? new Date(ts * 1000).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' }) : null;
+
+        // Price row: regular-session print + change vs previous close.
+        const chg = fin(q.dayChange) ? q.dayChange : (fin(q.price) && fin(q.prevClose) ? q.price - q.prevClose : null);
+        const pct = fin(q.dayChangePct) ? q.dayChangePct : (fin(chg) && fin(q.prevClose) && q.prevClose ? chg / q.prevClose * 100 : null);
+        const chgCls = fin(chg) ? (chg >= 0 ? 'pos' : 'neg') : '';
+        const sign = (v) => v >= 0 ? '+' : '';
+        const chgTxt = fin(chg) ? sign(chg) + money(chg) + (fin(pct) ? ' (' + sign(pct) + pct.toFixed(2) + '%)' : '') : '';
+
+        // Session state + the time of the regular-session print, in ET.
+        const st = String(q.marketState || '').toUpperCase();
+        let stateTxt, dot;
+        if (st === 'REGULAR')                       { stateTxt = 'Market open';  dot = 'live'; }
+        else if (st === 'PRE' || st === 'PREPRE')   { stateTxt = 'Pre-market';   dot = 'ext'; }
+        else if (st === 'POST' || st === 'POSTPOST') { stateTxt = 'After hours';  dot = 'ext'; }
+        else                                        { stateTxt = 'Market closed'; dot = ''; }
+        let asOf = '';
+        if (fin(q.regularMarketTime)) {
+          try {
+            const d = new Date(q.regularMarketTime * 1000);
+            const sameDay = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', month: 'short', day: 'numeric' });
+            const today = sameDay.format(new Date()), day = sameDay.format(d);
+            const t = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hour: 'numeric', minute: '2-digit' }).format(d);
+            asOf = (day === today ? '' : day + ' ') + t + ' ET';
+          } catch (e) { asOf = ''; }
+        }
+        const stateHtml = '<span class="ks-state"><span class="ks-dot ' + dot + '"></span>' + esc(stateTxt) +
+          (asOf ? ' · ' + esc(st === 'REGULAR' ? asOf : 'last ' + asOf) : '') + '</span>';
+
+        // Extended-hours print, when Yahoo has one for the current session.
+        let extHtml = '';
+        const ext = (st === 'PRE' || st === 'PREPRE') && fin(q.preMarketPrice)
+          ? { tag: 'Pre-market', p: q.preMarketPrice, c: q.preMarketChange, pc: q.preMarketChangePercent }
+          : (st === 'POST' || st === 'POSTPOST' || st === 'CLOSED') && fin(q.postMarketPrice)
+            ? { tag: 'After hours', p: q.postMarketPrice, c: q.postMarketChange, pc: q.postMarketChangePercent } : null;
+        if (ext) {
+          const c = fin(ext.c) ? (ext.c >= 0 ? 'pos' : 'neg') : '';
+          extHtml = '<div class="ks-ext">' + esc(ext.tag) + ' <strong>' + money(ext.p) + '</strong>' +
+            (fin(ext.c) ? ' <span class="' + c + '">' + sign(ext.c) + money(ext.c) + (fin(ext.pc) ? ' (' + sign(ext.pc) + ext.pc.toFixed(2) + '%)' : '') + '</span>' : '') + '</div>';
+        }
+
+        const tile = (label, val) => '<div class="ks-tile"><div class="kst-label">' + label + '</div><div class="kst-val">' + val + '</div></div>';
+        const range = fin(q.fiftyTwoWeekLow) && fin(q.fiftyTwoWeekHigh) ? px(q.fiftyTwoWeekLow) + ' – ' + px(q.fiftyTwoWeekHigh) : '—';
+        const yieldTxt = fin(q.dividendYieldPct) && q.dividendYieldPct > 0 ? q.dividendYieldPct.toFixed(2) + '%' : '—';
+        const epsTxt = fin(f.eps) ? money(f.eps) : (ksState.factsLoaded ? '—' : '…');
+        const tiles = '<div class="ks-tiles">' +
+          tile('Market cap', big(q.marketCap)) +
+          tile('P/E (ttm)', ratio(q.trailingPE)) +
+          tile('Fwd P/E', ratio(q.forwardPE)) +
+          tile('EPS (ttm)', epsTxt) +
+          tile('Div yield', yieldTxt) +
+          tile('52W range', range) +
+          '</div>';
+
+        const facts = [];
+        if (f.sector) facts.push('<span><span class="ks-f-label">Sector</span><strong>' + esc(f.sector) + '</strong>' + (f.industry ? ' <span style="color:var(--term-dim)">· ' + esc(f.industry) + '</span>' : '') + '</span>');
+        const ne = fmtDate(f.nextEarnings);
+        if (ne) facts.push('<span><span class="ks-f-label">Next earnings</span><strong>' + esc(ne) + '</strong></span>');
+        const factsHtml = facts.length ? '<p class="ks-facts">' + facts.join('') + '</p>' : '';
+
+        const exch = KS_EXCHANGE[q.exchange] || (q.exchange ? esc(q.exchange) : '');
+        const ident = [esc(sym), exch, esc(q.currency || 'USD')].filter(Boolean).join(' · ');
+
+        el.className = 'ks-card';
+        el.innerHTML =
+          '<div class="ks-name">' + esc(q.shortName || sym) + '</div>' +
+          '<div class="ks-ident">' + ident + '</div>' +
+          '<div class="ks-price-row"><span class="ks-price">' + money(q.price) + '<span class="ks-ccy">' + esc(q.currency || 'USD') + '</span></span>' +
+          (chgTxt ? '<span class="ks-chg ' + chgCls + '">' + chgTxt + '</span>' : '') + stateHtml + '</div>' +
+          extHtml + tiles + factsHtml +
+          '<p class="ks-note">Live quote via Yahoo Finance — the same feed as the chart above, refreshed every minute.</p>';
+      }
+      window.__ksPaintQuote = (q) => { ksState.q = q; renderKeyStatsCard(); };
+      function paintKeyStatsFacts(data) {
+        ksState.factsLoaded = true;
+        if (data) {
+          const ks = data.keyStatistics || {}, pr = data.profile || {}, ov = data.overview || {};
+          ksState.facts = { eps: ks.dilutedEps, sector: pr.sector, industry: pr.industry, nextEarnings: ov.nextEarningsDate };
+        }
+        renderKeyStatsCard();
+      }
+
       function renderOverview(ov) {
         const el = document.getElementById('overviewContent');
         if (!el) return;
@@ -9142,10 +9356,11 @@
           console.warn('Analyst proxy failed:', e);
           // Hide both dependent panels — the fetch is the only data source.
           if (section) section.style.display = 'none';
+          try { paintKeyStatsFacts(null); } catch (e2) { /* card shows dashes */ }
           const ovEl = document.getElementById('overviewContent');
           if (ovEl) {
             // Just show a subtle empty state; don't hide the section since
-            // the Key Statistics widget above it is still valuable.
+            // the Key Statistics card above it is still valuable.
             ovEl.className = 'ov-empty';
             ovEl.textContent = 'Ownership data unavailable right now.';
           }
@@ -9171,6 +9386,8 @@
         renderOverview(data && data.overview);
         // Same for the Company Profile panel.
         renderProfile(data && data.profile);
+        // EPS, sector and next-earnings tiles on the Key Statistics card.
+        try { paintKeyStatsFacts(data); } catch (e) { console.warn('paintKeyStatsFacts failed:', e); }
         // Key Statistics table (Financials & Earnings card at page bottom).
         // Handles ETFs / non-covered tickers by hiding itself when Yahoo
         // returns essentially no financials.
