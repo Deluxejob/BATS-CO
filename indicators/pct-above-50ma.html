@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>% of Stocks Above 50 MA — BATS.CO Indicator Explainer</title>
+  <meta name="description" content="How BATS.CO uses the percentage of large-cap S&P constituents trading above their 50-day moving average — the fast-moving breadth gauge — and what 20 years of data show about short-term washouts." />
+  <!-- BATS SEO block -->
+  <link rel="canonical" href="https://bats.co/indicators/pct-above-50ma.html">
+  <meta property="og:site_name" content="BATS.CO">
+  <meta property="og:title" content="% of Stocks Above 50 MA — BATS.CO Indicator Explainer">
+  <meta property="og:description" content="How BATS.CO uses the percentage of large-cap S&P constituents trading above their 50-day moving average — the fast-moving breadth gauge — and what 20 years of data show about short-term washouts.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bats.co/indicators/pct-above-50ma.html">
+  <meta property="og:image" content="https://bats.co/og-card.png?v=2">
+  <meta property="og:image:alt" content="BATS.CO market-sentiment gauge — Is now a good time to buy stocks?">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="How BATS.CO uses the percentage of large-cap S&P constituents trading above their 50-day moving average — the fast-moving breadth gauge — and what 20 years of data show about short-term washouts.">
+  <meta name="twitter:image" content="https://bats.co/og-card.png?v=2">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Teko:wght@600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="brand">
+      <a href="../index.html" class="brand-link">
+        <img src="/stock-market-sentiment-bull-logo.png" alt="BATS bull logo" class="brand-logo" />
+        <div class="brand-text">
+          <h1>Benchmark Asset and Trend Scenarios</h1>
+        </div>
+      </a>
+      <p class="breadcrumb"><a href="../index.html">← Back to Score</a></p>
+    </div>
+    <div class="market-toggle" role="tablist" aria-label="Choose market">
+      <a href="../index.html?market=sp500"  class="market-toggle-btn" data-market-toggle="sp500"  role="tab">S&amp;P 500</a>
+      <a href="../index.html?market=nasdaq" class="market-toggle-btn" data-market-toggle="nasdaq" role="tab">Nasdaq 100</a>
+    </div>
+    <nav class="site-nav">
+      <a href="../index.html#gauge">Score</a>
+      <a href="../quotes.html">Dashboard</a>
+      <a href="../watchlist.html">Watchlist</a>
+      <a href="../markets.html">Markets</a>
+      <a href="../sector-rotation.html">Sector Rotation</a>
+      <a href="../concentration.html">Concentration</a>
+      <a href="../market-ratios.html">Market Ratios</a>
+      <a href="../risk-watch.html">Risk Watch</a>
+      <a href="../valuations.html">Valuations</a>
+      <a href="../market-signals.html">Strategies</a>
+      <a href="../signals.html">Signals</a>
+      <div class="nav-more">
+        <button type="button" class="nav-more-btn" aria-haspopup="true" aria-expanded="false">More<span class="caret" aria-hidden="true">&#9662;</span></button>
+        <div class="nav-more-menu">
+          <a href="../divergences.html">Divergences</a>
+          <a href="../consumer.html">Consumer</a>
+          <a href="../pelosi.html">Pelosi Trades</a>
+          <a href="../pe.html">Private Equity</a>
+          <a href="../signal-testing.html">Signal Testing</a>
+        </div>
+      </div>
+    </nav>
+    <script src="../nav-more.js" defer></script>
+    <script>
+      (function(){
+        const here = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
+        const isHome = here === 'index.html';
+        document.querySelectorAll('.site-nav a').forEach(a => {
+          const raw = (a.getAttribute('href') || '').toLowerCase();
+          const target = raw.split('/').pop().split('#')[0];
+          if (isHome && raw.startsWith('#'))       a.classList.add('active');
+          else if (target && target === here)       a.classList.add('active');
+        });
+      })();
+    </script>
+  </header>
+
+  <main class="explainer">
+
+    <section class="explainer-hero">
+      <p class="eyebrow">INDICATOR EXPLAINER · #07</p>
+      <h1>% of Stocks Above 50 MA &mdash; the fast breadth gauge</h1>
+      <p class="lede">
+        Of the ~100 large-cap S&amp;P constituents we track, how many are currently
+        trading above their own 50-day moving average? This is the faster-moving
+        cousin of our <a href="pct-above-200ma.html">% Above 200 MA</a> indicator:
+        <strong>it tells you whether a short-term pullback or rally is broad-based,
+        weeks before the 200-day version reacts.</strong>
+      </p>
+    </section>
+
+    <section id="current-reading-section">
+      <div class="section-head">
+        <h2>Today's reading</h2>
+        <p>Same number you'll see on this component's card on the Score page.</p>
+      </div>
+      <div id="currentReading"><div class="comp-card current-reading-card"><em>Loading current reading&hellip;</em></div></div>
+    </section>
+
+    <section id="whatis">
+      <h2>What is "% of stocks above their 50-day MA"?</h2>
+      <p>
+        For each stock in our tracked universe (~100 continuously-public large-cap
+        S&amp;P constituents), we compute its 50-day moving average and check
+        whether today's price is above or below that line. The BATS number is
+        <strong>the percentage of the universe currently above its short-term trend</strong>.
+      </p>
+      <p>
+        Professional platforms track the full-index version as
+        <code>$SPXA50R</code>. Because a 50-day average follows price much more
+        closely than a 200-day one, this gauge swings farther and faster: an
+        ordinary 5&ndash;8% pullback can drag it from 80% down to 20% in a few
+        weeks, and a sharp rally can send it right back. That volatility is the
+        point &mdash; it is an early-warning and early-recovery signal, not a
+        long-term regime measure.
+      </p>
+      <div class="key-thresholds card">
+        <h3>Historical distribution (2005&ndash;2026)</h3>
+        <ul>
+          <li><span class="range">Median</span> ~65% (vs ~75% for the 200-day version)</li>
+          <li><span class="range">Bottom decile</span> below ~27% (routine corrections reach here)</li>
+          <li><span class="range">Top decile</span> above ~86% (short-term thrusts and melt-ups)</li>
+          <li><span class="range">Extreme low</span> below 15% &mdash; about 4% of trading days (2008, 2011, 2015, 2018, 2020, 2022)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="howbats">
+      <h2>How BATS uses % above 50 MA</h2>
+      <p>
+        This is a <strong>short-term participation</strong> indicator with a
+        contrarian tail at the low end. It carries a small weight in the
+        composite (4%, versus 14% for the 200-day version) because it is noisy:
+        it is meant to add timing texture to the slower breadth measures, not to
+        drive the score on its own.
+      </p>
+      <p>
+        Direction follows our standard convention:
+        <strong>very few stocks above their 50-day &rarr; LOW BATS</strong>
+        (short-term washout, bounce setup), <strong>most stocks above their
+        50-day &rarr; HIGH BATS</strong> (broad short-term uptrend). The point
+        mapping mirrors the 200-day version so the two can be read side by side.
+      </p>
+      <div class="backtest-table-wrap">
+        <table class="backtest-table">
+          <thead>
+            <tr><th>% above 50 MA</th><th class="num">BATS points</th><th>Bucket</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Below 15%</td><td class="num">5</td><td><span class="bucket-dot" style="background:var(--s-ext)"></span>Extremely Oversold</td></tr>
+            <tr><td>15% &ndash; 30%</td><td class="num">5 &ndash; 25</td><td><span class="bucket-dot" style="background:var(--s1)"></span>Very Oversold &rarr; Oversold</td></tr>
+            <tr><td>30% &ndash; 45%</td><td class="num">25 &ndash; 45</td><td><span class="bucket-dot" style="background:var(--s2)"></span>Slightly Bearish</td></tr>
+            <tr><td>45% &ndash; 65%</td><td class="num">45 &ndash; 65</td><td><span class="bucket-dot" style="background:var(--s3)"></span>Neutral &rarr; Slightly Bullish</td></tr>
+            <tr><td>65% &ndash; 85%</td><td class="num">65 &ndash; 80</td><td><span class="bucket-dot" style="background:var(--s5)"></span>Bullish</td></tr>
+            <tr><td>Above 85%</td><td class="num">80 &ndash; 90</td><td><span class="bucket-dot" style="background:var(--s5)"></span>Bullish (broad thrust)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="disclaimer" style="margin-top:1rem">
+        <strong>Note:</strong> As with the 200-day version, the score caps at
+        ~90. Very high short-term breadth is not treated as an exhaustion
+        signal &mdash; the backtest below shows forward returns from 90%+
+        readings have run slightly <em>above</em> baseline, not below it.
+      </p>
+    </section>
+
+    <section id="backtest" class="backtest">
+      <div class="section-head">
+        <h2>Does it work? &mdash; Historical backtest (2005&ndash;2026)</h2>
+        <p>
+          For every trading day where we have a valid breadth reading, we
+          compute this indicator's BATS score and measure how the S&amp;P 500
+          actually performed 6 and 12 months later. ~5,200 samples across
+          two crashes (2008, 2020) and a dozen ordinary corrections.
+        </p>
+      </div>
+      <div class="backtest-highlight" id="backtestHighlight">
+        <em>Loading backtest&hellip;</em>
+      </div>
+      <div class="backtest-table-wrap">
+        <table id="backtestTable" class="backtest-table"></table>
+      </div>
+      <p class="backtest-meta" id="backtestMeta">Loading historical data&hellip;</p>
+    </section>
+
+    <section id="findings">
+      <h2>What the data actually says</h2>
+      <p>Three findings from the 20-year backtest. The shape is the same as the 200-day version &mdash; but every edge is smaller, because short-term washouts resolve faster and more often turn out to be mere pullbacks:</p>
+      <div class="findings-grid">
+        <div class="finding finding-pos">
+          <div class="finding-num">1</div>
+          <h3>Extreme short-term washouts are still a real buy signal &mdash; just a smaller one.</h3>
+          <p>
+            When fewer than 15% of stocks were above their 50-day MA, the S&amp;P was
+            up an average of <strong>+22.5%</strong> over the next 12 months, with
+            <strong>91% of ~230 instances positive</strong>, and <strong>+11.4%</strong>
+            over 6 months. That is roughly double the +10% baseline &mdash; a clear
+            edge, but well short of the +34% the 200-day version delivers from its
+            own sub-15% zone.
+          </p>
+          <p class="finding-takeaway">
+            <strong>Takeaway:</strong> A 50-day washout says "a bounce is likely."
+            A 200-day washout says "a major low is likely." Treat the fast gauge
+            as the early warning and the slow gauge as the confirmation.
+          </p>
+        </div>
+
+        <div class="finding finding-neg">
+          <div class="finding-num">2</div>
+          <h3>The 25&ndash;40% "early bounce" zone is the weakest.</h3>
+          <p>
+            Readings between 25% and 40% &mdash; the market has started to lift
+            off a short-term low but most stocks are still below trend &mdash;
+            produced the softest forward returns in the data: about
+            <strong>+8.8%</strong> over 12 months with only <strong>72&ndash;75%</strong>
+            positive, versus +10.3% and 81% at baseline. Same pattern as the
+            200-day version's 30&ndash;40% zone.
+          </p>
+          <p class="finding-takeaway">
+            <strong>Takeaway:</strong> The first bounce off a breadth low is the
+            least reliable part of the cycle. Wait for the fast gauge to clear
+            45&ndash;50% before trusting the recovery.
+          </p>
+        </div>
+
+        <div class="finding finding-info">
+          <div class="finding-num">3</div>
+          <h3>Breadth thrusts (90%+) are bullish, not exhausted.</h3>
+          <p>
+            When 90% or more of stocks were above their 50-day MA, forward 12mo
+            returns averaged <strong>+10.6%</strong> with <strong>92%</strong>
+            positive &mdash; the highest hit rate of any bucket. These readings
+            cluster right after major lows (2009, 2020, 2023), when nearly
+            everything turns up at once. The intuition that "everything is
+            overbought" precedes a selloff is <em>not supported by history</em>.
+          </p>
+          <p class="finding-takeaway">
+            <strong>Takeaway:</strong> A surge from below 30% to above 90% within
+            a couple of months is the classic breadth-thrust signature. It has
+            historically marked the start of new uptrends, not the end of old ones.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="howtouse">
+      <h2>How to use this information</h2>
+      <ol class="usage-list">
+        <li>
+          <strong>Read it alongside the 200-day version.</strong>
+          The 50-day gauge moves first. When it collapses below 20% while the
+          200-day gauge is still above 50%, you are most likely looking at a
+          correction inside a bull market &mdash; historically a dip to buy.
+          When both are low, the regime itself is in question.
+        </li>
+        <li>
+          <strong>The extreme low is the actionable reading.</strong>
+          Below 15% happens on about 4% of trading days and has been positive
+          12 months later 91% of the time. It is the single reading on this
+          gauge that has earned its contrarian reputation.
+        </li>
+        <li>
+          <strong>Ignore the middle.</strong>
+          Between 40% and 85% &mdash; roughly 70% of all trading days &mdash;
+          forward returns sit at or slightly below baseline. The gauge adds
+          little information here; let the slower indicators drive.
+        </li>
+        <li>
+          <strong>Don't fade thrusts.</strong>
+          A jump above 90% after a washout is confirmation that the rally is
+          broad, not a sign it is over. 92% of such readings were higher a year later.
+        </li>
+        <li>
+          <strong>Universe caveat.</strong>
+          We compute this from ~100 large-cap S&amp;P constituents that have
+          been continuously public since 2005. This overweights mega-caps versus
+          the full 500 and can read HIGHER than the equal-weight universe in
+          Mag-7-led tapes. The Nasdaq 100 tab scores the same breadth reading
+          against Nasdaq 100 forward returns.
+        </li>
+      </ol>
+      <p class="disclaimer">
+        <strong>Reminder:</strong> None of this is investment advice. Historical patterns
+        are not guarantees. Always do your own research or talk to a financial professional.
+      </p>
+    </section>
+
+    <div class="next-nav">
+      <a class="btn-primary" href="../index.html">&larr; Back to Score</a>
+      <a class="btn-primary" href="pct-above-200ma.html">Slow cousin: % Above 200 MA &rarr;</a>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>BATS.CO &copy; <span id="footerYear"></span> &middot; For informational purposes only. Not investment advice.</p>
+  </footer>
+
+  <script>
+    window.BATS_DATA_BASE = '../data/';
+    window.BATS_BACKTEST_KIND = 'pct_above_50ma';
+    window.BATS_INDICATOR_KEY = 'pct_above_50ma';
+  </script>
+  <script src="../app.js"></script>
+  <script src="../backtest.js"></script>
+  <script src="../ticker-search.js" defer></script>
+</body>
+</html>

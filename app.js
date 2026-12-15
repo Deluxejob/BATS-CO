@@ -893,7 +893,7 @@ const COMPONENTS = [
     value: '0.00% (loading)',
     signal: scoreMA50(0),
     advisory: ma50Advisory(0),
-    explainer: 'indicators/ma200.html',
+    explainer: 'indicators/ma50.html',
   },
   {
     key: 'pct_above_200ma',
@@ -917,7 +917,7 @@ const COMPONENTS = [
     value: '— (loading)',
     signal: scorePctAbove50MA(50),
     advisory: pctAbove50MAAdvisory(50),
-    explainer: 'indicators/pct-above-200ma.html',
+    explainer: 'indicators/pct-above-50ma.html',
   },
   {
     key: 'junk_demand',

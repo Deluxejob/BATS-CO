@@ -20,6 +20,9 @@ const BT_MC = (typeof MARKET_CONFIG !== 'undefined')
   : { volCsv: 'vix.csv', volIsOHLC: false, breadthEqualCsv: 'rsp.csv',
       breadthCapCsv: 'spy.csv', rsiCsv: 'spy.csv', indexCsv: 'spx.csv',
       stockCsv: 'spy.csv' };
+// Display name of the index whose forward returns the backtest measures
+// ('S&P 500' or 'Nasdaq 100'), so the result text matches the selected tab.
+const BT_INDEX_NAME = (BT_MC && BT_MC.indexTicker) || 'S&P 500';
 
 async function fetchText(path) {
   const res = await fetch(path);
@@ -309,11 +312,19 @@ async function runSectorRegimeBacktest() {
 }
 
 // ============================================================
-// % ABOVE 200 MA BACKTEST — daily breadth vs SPX forward returns.
+// % ABOVE N-DAY MA BACKTEST — daily breadth vs SPX forward returns.
+// Shared by the 200-day and 50-day variants; each passes its own CSV
+// and scoring function.
 // ============================================================
 async function runPctAbove200MABacktest() {
+  return runPctAboveBacktest('pct_above_200ma.csv', scorePctAbove200MA);
+}
+async function runPctAbove50MABacktest() {
+  return runPctAboveBacktest('pct_above_50ma.csv', scorePctAbove50MA);
+}
+async function runPctAboveBacktest(csvName, scoreFn) {
   const [pctText, spxText] = await Promise.all([
-    fetchText(DATA_BASE + 'pct_above_200ma.csv'),
+    fetchText(DATA_BASE + csvName),
     fetchText(DATA_BASE + BT_MC.indexCsv),
   ]);
   const pct = parsePctAbove(pctText);
@@ -330,7 +341,7 @@ async function runPctAbove200MABacktest() {
       }
     }
     if (xi == null) continue;
-    const score = scorePctAbove200MA(p.pct);
+    const score = scoreFn(p.pct);
     if (score == null) continue;
     const spxNow = spx[xi].close;
     const spx6   = spx[xi + TRADING_DAYS_6MO];
@@ -351,15 +362,21 @@ async function runPctAbove200MABacktest() {
 // SPX vs 200-day MA BACKTEST — distance from long-term trend
 // ============================================================
 async function runMa200Backtest() {
+  return runMaDistanceBacktest(SMA_PERIOD, scoreMA200);
+}
+async function runMa50Backtest() {
+  return runMaDistanceBacktest(50, scoreMA50);
+}
+async function runMaDistanceBacktest(period, scoreFn) {
   const spxText = await fetchText(DATA_BASE + BT_MC.indexCsv);
   const spx = parseDateClose(spxText);
-  const sma200 = computeSmaSeriesBacktest(spx.map(r => r.close), SMA_PERIOD);
+  const sma = computeSmaSeriesBacktest(spx.map(r => r.close), period);
 
   const trades = [];
-  for (let i = SMA_PERIOD - 1; i < spx.length; i++) {
-    if (sma200[i] == null) continue;
-    const dist = (spx[i].close / sma200[i] - 1) * 100;
-    const score = scoreMA200(dist);
+  for (let i = period - 1; i < spx.length; i++) {
+    if (sma[i] == null) continue;
+    const dist = (spx[i].close / sma[i] - 1) * 100;
+    const score = scoreFn(dist);
     if (score == null) continue;
     const spxNow = spx[i].close;
     const spx6   = spx[i + TRADING_DAYS_6MO];
@@ -668,7 +685,7 @@ function renderBacktest({ summary, baseline, dateFrom, dateTo }) {
 
   metaEl.textContent =
     `${baseline.n.toLocaleString()} trading days sampled, ${dateFrom} → ${dateTo}. ` +
-    `Forward returns are S&P 500 close-to-close, 6 months (126 trading days) and 12 months (252 trading days) after each date.`;
+    `Forward returns are ${BT_INDEX_NAME} close-to-close, 6 months (126 trading days) and 12 months (252 trading days) after each date.`;
 
   // Headline finding — highlight the extremes.
   const veryOversold = summary[0];
@@ -676,13 +693,13 @@ function renderBacktest({ summary, baseline, dateFrom, dateTo }) {
   const veryBullish  = summary[6];
   const parts = [];
   if (veryOversold.n >= 20 && veryOversold.avg12mo != null) {
-    parts.push(`<li>When BATS read <strong>${veryOversold.bucket}</strong> (${veryOversold.n} days), the S&P 500 was up an average of <strong class="${returnClass(veryOversold.avg12mo)}">${fmtPct(veryOversold.avg12mo)}</strong> 12 months later — vs ${fmtPct(baseline.avg12mo)} on any random day.</li>`);
+    parts.push(`<li>When BATS read <strong>${veryOversold.bucket}</strong> (${veryOversold.n} days), the ${BT_INDEX_NAME} was up an average of <strong class="${returnClass(veryOversold.avg12mo)}">${fmtPct(veryOversold.avg12mo)}</strong> 12 months later — vs ${fmtPct(baseline.avg12mo)} on any random day.</li>`);
   }
   if (oversold.n >= 20 && oversold.avg12mo != null) {
-    parts.push(`<li>When BATS read <strong>${oversold.bucket}</strong> (${oversold.n} days), the S&P 500 was up an average of <strong class="${returnClass(oversold.avg12mo)}">${fmtPct(oversold.avg12mo)}</strong> 12 months later.</li>`);
+    parts.push(`<li>When BATS read <strong>${oversold.bucket}</strong> (${oversold.n} days), the ${BT_INDEX_NAME} was up an average of <strong class="${returnClass(oversold.avg12mo)}">${fmtPct(oversold.avg12mo)}</strong> 12 months later.</li>`);
   }
   if (veryBullish.n >= 20 && veryBullish.avg12mo != null) {
-    parts.push(`<li>When BATS read <strong>${veryBullish.bucket}</strong> (${veryBullish.n} days), the S&P 500 was up <strong class="${returnClass(veryBullish.avg12mo)}">${fmtPct(veryBullish.avg12mo)}</strong> 12 months later.</li>`);
+    parts.push(`<li>When BATS read <strong>${veryBullish.bucket}</strong> (${veryBullish.n} days), the ${BT_INDEX_NAME} was up <strong class="${returnClass(veryBullish.avg12mo)}">${fmtPct(veryBullish.avg12mo)}</strong> 12 months later.</li>`);
   }
   if (highlightEl && parts.length) {
     highlightEl.innerHTML = `<ul>${parts.join('')}</ul>`;
@@ -699,7 +716,9 @@ document.addEventListener('DOMContentLoaded', () => {
                : kind === 'rsi'              ? runRsiBacktest
                : kind === 'junk'             ? runJunkBacktest
                : kind === 'ma200'            ? runMa200Backtest
+               : kind === 'ma50'             ? runMa50Backtest
                : kind === 'pct_above_200ma'  ? runPctAbove200MABacktest
+               : kind === 'pct_above_50ma'   ? runPctAbove50MABacktest
                : kind === 'sector_regime'    ? runSectorRegimeBacktest
                : kind === 'yield_spread'     ? runYieldSpreadBacktest
                : kind === 'blended'          ? runBlendedBacktest
