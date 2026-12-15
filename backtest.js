@@ -359,15 +359,21 @@ async function runPctAboveBacktest(csvName, scoreFn) {
 // SPX vs 200-day MA BACKTEST — distance from long-term trend
 // ============================================================
 async function runMa200Backtest() {
+  return runMaDistanceBacktest(SMA_PERIOD, scoreMA200);
+}
+async function runMa50Backtest() {
+  return runMaDistanceBacktest(50, scoreMA50);
+}
+async function runMaDistanceBacktest(period, scoreFn) {
   const spxText = await fetchText(DATA_BASE + BT_MC.indexCsv);
   const spx = parseDateClose(spxText);
-  const sma200 = computeSmaSeriesBacktest(spx.map(r => r.close), SMA_PERIOD);
+  const sma = computeSmaSeriesBacktest(spx.map(r => r.close), period);
 
   const trades = [];
-  for (let i = SMA_PERIOD - 1; i < spx.length; i++) {
-    if (sma200[i] == null) continue;
-    const dist = (spx[i].close / sma200[i] - 1) * 100;
-    const score = scoreMA200(dist);
+  for (let i = period - 1; i < spx.length; i++) {
+    if (sma[i] == null) continue;
+    const dist = (spx[i].close / sma[i] - 1) * 100;
+    const score = scoreFn(dist);
     if (score == null) continue;
     const spxNow = spx[i].close;
     const spx6   = spx[i + TRADING_DAYS_6MO];
@@ -707,6 +713,7 @@ document.addEventListener('DOMContentLoaded', () => {
                : kind === 'rsi'              ? runRsiBacktest
                : kind === 'junk'             ? runJunkBacktest
                : kind === 'ma200'            ? runMa200Backtest
+               : kind === 'ma50'             ? runMa50Backtest
                : kind === 'pct_above_200ma'  ? runPctAbove200MABacktest
                : kind === 'pct_above_50ma'   ? runPctAbove50MABacktest
                : kind === 'sector_regime'    ? runSectorRegimeBacktest

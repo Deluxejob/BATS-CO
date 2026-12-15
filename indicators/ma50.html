@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>S&P vs 50-day MA — BATS.CO Indicator Explainer</title>
+  <meta name="description" content="How BATS.CO scores the S&P 500's distance from its 50-day moving average — the short-term trend line — and what 36 years of data show about pullbacks, breakdowns and extended rallies." />
+  <!-- BATS SEO block -->
+  <link rel="canonical" href="https://bats.co/indicators/ma50.html">
+  <meta property="og:site_name" content="BATS.CO">
+  <meta property="og:title" content="S&amp;P vs 50-day MA — BATS.CO Indicator Explainer">
+  <meta property="og:description" content="How BATS.CO scores the S&amp;P 500's distance from its 50-day moving average — the short-term trend line — and what 36 years of data show about pullbacks, breakdowns and extended rallies.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bats.co/indicators/ma50.html">
+  <meta property="og:image" content="https://bats.co/og-card.png?v=2">
+  <meta property="og:image:alt" content="BATS.CO market-sentiment gauge — Is now a good time to buy stocks?">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="">
+  <meta name="twitter:description" content="How BATS.CO scores the S&amp;P 500's distance from its 50-day moving average — the short-term trend line — and what 36 years of data show about pullbacks, breakdowns and extended rallies.">
+  <meta name="twitter:image" content="https://bats.co/og-card.png?v=2">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Teko:wght@600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="brand">
+      <a href="../index.html" class="brand-link">
+        <img src="/stock-market-sentiment-bull-logo.png" alt="BATS bull logo" class="brand-logo" />
+        <div class="brand-text">
+          <h1>Benchmark Asset and Trend Scenarios</h1>
+        </div>
+      </a>
+      <p class="breadcrumb"><a href="../index.html">← Back to Score</a></p>
+    </div>
+    <div class="market-toggle" role="tablist" aria-label="Choose market">
+      <a href="../index.html?market=sp500"  class="market-toggle-btn" data-market-toggle="sp500"  role="tab">S&amp;P 500</a>
+      <a href="../index.html?market=nasdaq" class="market-toggle-btn" data-market-toggle="nasdaq" role="tab">Nasdaq 100</a>
+    </div>
+    <nav class="site-nav">
+      <a href="../index.html#gauge">Score</a>
+      <a href="../quotes.html">Dashboard</a>
+      <a href="../watchlist.html">Watchlist</a>
+      <a href="../markets.html">Markets</a>
+      <a href="../sector-rotation.html">Sector Rotation</a>
+      <a href="../concentration.html">Concentration</a>
+      <a href="../market-ratios.html">Market Ratios</a>
+      <a href="../risk-watch.html">Risk Watch</a>
+      <a href="../valuations.html">Valuations</a>
+      <a href="../market-signals.html">Strategies</a>
+      <a href="../signals.html">Signals</a>
+      <div class="nav-more">
+        <button type="button" class="nav-more-btn" aria-haspopup="true" aria-expanded="false">More<span class="caret" aria-hidden="true">&#9662;</span></button>
+        <div class="nav-more-menu">
+          <a href="../divergences.html">Divergences</a>
+          <a href="../consumer.html">Consumer</a>
+          <a href="../pelosi.html">Pelosi Trades</a>
+          <a href="../pe.html">Private Equity</a>
+          <a href="../signal-testing.html">Signal Testing</a>
+        </div>
+      </div>
+    </nav>
+    <script src="../nav-more.js" defer></script>
+    <script>
+      (function(){
+        const here = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
+        const isHome = here === 'index.html';
+        document.querySelectorAll('.site-nav a').forEach(a => {
+          const raw = (a.getAttribute('href') || '').toLowerCase();
+          const target = raw.split('/').pop().split('#')[0];
+          if (isHome && raw.startsWith('#'))       a.classList.add('active');
+          else if (target && target === here)       a.classList.add('active');
+        });
+      })();
+    </script>
+  </header>
+
+  <main class="explainer">
+
+    <section class="explainer-hero">
+      <p class="eyebrow">INDICATOR EXPLAINER · #09</p>
+      <h1>S&P vs 50-day MA &mdash; the short-term trend line</h1>
+      <p class="lede">
+        The 50-day moving average is the trend line traders watch for the
+        <em>next few weeks</em>, the way the 200-day marks the next year. It
+        reacts to pullbacks and rallies months before its slower cousin
+        &mdash; and the data shows <strong>the same counter-intuitive lesson:
+        far above the 50-day is a strength signal, not a sell signal.</strong>
+      </p>
+    </section>
+
+    <section id="current-reading-section">
+      <div class="section-head">
+        <h2>Today's reading</h2>
+        <p>Same number you'll see on this component's card on the Score page.</p>
+      </div>
+      <div id="currentReading"><div class="comp-card current-reading-card"><em>Loading current reading&hellip;</em></div></div>
+    </section>
+
+    <section id="whatis">
+      <h2>What is the 50-day moving average?</h2>
+      <p>
+        The average of the index's closing prices over the last 50 trading
+        days &mdash; roughly ten weeks. It hugs price much more closely than
+        the <a href="ma200.html">200-day MA</a>, so the index crosses it far
+        more often: a routine 5% pullback will usually break the 50-day while
+        leaving the 200-day untouched. That makes it a short-term trend
+        gauge rather than a regime gauge.
+      </p>
+      <ul class="key-thresholds card"><li>
+        <strong>Above the 50-day MA</strong> &mdash; short-term <em>uptrend</em>;
+        dips are being bought.<br>
+        <strong>Below the 50-day MA</strong> &mdash; short-term <em>weakness</em>;
+        rallies are being sold.<br>
+        <strong>Distance from the MA</strong> tells us how stretched the move
+        is in either direction.
+      </li></ul>
+      <p>
+        <strong>Scale matters:</strong> because the 50-day tracks price so
+        closely, the typical distance is small. Over 1990&ndash;2026 the S&amp;P's
+        median distance is <strong>+1.4%</strong>, and 90% of days fall between
+        about <strong>&minus;6% and +6%</strong>. A reading of &minus;8% is as
+        rare for the 50-day as &minus;15% is for the 200-day. The BATS thresholds
+        are tightened accordingly.
+      </p>
+    </section>
+
+    <section id="howbats">
+      <h2>How BATS uses it</h2>
+      <p>
+        Same direction convention as our other components: <strong>far below the
+        MA = LOW BATS</strong> (short-term oversold), <strong>far above the MA = HIGH
+        BATS</strong>. It carries a small weight in the composite (4%, versus 8% for
+        the 200-day version) because it is noisier &mdash; it adds short-term
+        timing texture, it does not set the regime.
+      </p>
+      <div class="backtest-table-wrap">
+        <table class="backtest-table">
+          <thead>
+            <tr><th>Distance from 50-day MA</th><th class="num">BATS points</th><th>Bucket</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Below &minus;8%</td><td class="num">5</td><td><span class="bucket-dot" style="background:var(--s-ext)"></span>Extremely Oversold</td></tr>
+            <tr><td>&minus;8% to &minus;3%</td><td class="num">5 &ndash; 30</td><td><span class="bucket-dot" style="background:var(--s1)"></span>Oversold</td></tr>
+            <tr><td>&minus;3% to 0%</td><td class="num">30 &ndash; 50</td><td><span class="bucket-dot" style="background:var(--s2)"></span>Slightly Bearish &rarr; Neutral</td></tr>
+            <tr><td>0% to +3%</td><td class="num">50 &ndash; 70</td><td><span class="bucket-dot" style="background:var(--s4)"></span>Slightly Bullish</td></tr>
+            <tr><td>+3% to +6%</td><td class="num">70 &ndash; 88</td><td><span class="bucket-dot" style="background:var(--s5)"></span>Bullish</td></tr>
+            <tr><td>Above +6%</td><td class="num">90</td><td><span class="bucket-dot" style="background:var(--s6)"></span>Extended</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="backtest" class="backtest">
+      <div class="section-head">
+        <h2>Does it work? &mdash; Historical backtest (1990&ndash;2026)</h2>
+        <p>
+          For every trading day since 1990 with a full 50-day window behind it,
+          we compute the S&amp;P's distance from its 50-day MA and measure how the
+          S&amp;P 500 actually performed 6 and 12 months later. ~9,000 samples.
+        </p>
+      </div>
+      <div class="backtest-highlight" id="backtestHighlight">
+        <em>Loading backtest&hellip;</em>
+      </div>
+      <div class="backtest-table-wrap">
+        <table id="backtestTable" class="backtest-table"></table>
+      </div>
+      <p class="backtest-meta" id="backtestMeta">Loading historical data&hellip;</p>
+    </section>
+
+    <section id="findings">
+      <h2>What the data actually says</h2>
+      <p>Three findings from the 36-year backtest. The shape matches the 200-day version almost exactly, just compressed to a tighter scale:</p>
+      <div class="findings-grid">
+        <div class="finding finding-pos">
+          <div class="finding-num">1</div>
+          <h3>Deep below the 50-day = short-term capitulation, historically bought.</h3>
+          <p>
+            When the S&amp;P was more than 8% below its 50-day MA (n&asymp;225, about
+            2.5% of days), forward 12-month returns averaged <strong>+20.2%</strong>,
+            with <strong>82%</strong> positive &mdash; roughly double the +10% baseline.
+            These are the panic weeks: October 2008, March 2020, the 2011 and 2022
+            swoons. The 6-month hit rate is lower (68%) because the bottom often
+            takes a few more weeks to form.
+          </p>
+          <p class="finding-takeaway">
+            <strong>Takeaway:</strong> A crash through the 50-day is where the
+            selling tends to exhaust. Expect chop before the recovery, but the
+            12-month odds favor buyers.
+          </p>
+        </div>
+
+        <div class="finding finding-pos">
+          <div class="finding-num">2</div>
+          <h3>Far ABOVE the 50-day is the strongest bucket, not a warning.</h3>
+          <p>
+            When the S&amp;P was more than 6% above its 50-day MA, forward 12-month
+            returns averaged <strong>+15&ndash;20%</strong> with <strong>90&ndash;96%</strong>
+            positive &mdash; the best hit rates on this indicator. These readings
+            cluster in the first months after a major low (2009, 2020, 2023), when
+            the market is ripping off the bottom.
+          </p>
+          <p class="finding-takeaway">
+            <strong>Takeaway:</strong> "Too far above the 50-day, due for a
+            pullback" may be true for the next two weeks. It has <strong>not</strong>
+            been true for the next year. Don't fade a thrust.
+          </p>
+        </div>
+
+        <div class="finding finding-neg">
+          <div class="finding-num">3</div>
+          <h3>The real warning zone is "somewhat below."</h3>
+          <p>
+            When the S&amp;P sat between 3% and 8% below its 50-day MA &mdash; a
+            broken short-term trend that has not yet turned into a washout &mdash;
+            forward 12-month returns averaged only <strong>+8&ndash;9%</strong> with
+            just <strong>65&ndash;67%</strong> positive, the worst odds of any bucket
+            here. Same pattern the 200-day version shows in its 6&ndash;12% below zone.
+          </p>
+          <p class="finding-takeaway">
+            <strong>Takeaway:</strong> A moderately broken trend is a worse setup
+            than a full capitulation. Either wait for the flush (below &minus;8%)
+            or for price to reclaim the 50-day.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="howtouse">
+      <h2>How to use this information</h2>
+      <ol class="usage-list">
+        <li>
+          <strong>Read it with the 200-day.</strong>
+          Below the 50-day but above the 200-day is the classic "pullback in a
+          bull market" &mdash; historically a dip to buy once the 50-day is
+          reclaimed. Below both is a trend in question; let the slower
+          indicators decide.
+        </li>
+        <li>
+          <strong>The &minus;8% flush is the actionable reading.</strong>
+          Rare (about 2&ndash;3% of days) and ugly in the moment, but 12 months
+          later the S&amp;P was higher 82% of the time with a +20% average.
+        </li>
+        <li>
+          <strong>Don't sell strength.</strong>
+          Readings above +6% have the best forward odds on this gauge. Strong
+          thrusts tend to continue.
+        </li>
+        <li>
+          <strong>The middle is noise.</strong>
+          Between &minus;3% and +3% &mdash; about 60% of all days &mdash; forward
+          returns sit at baseline. This indicator earns its keep only at the tails.
+        </li>
+      </ol>
+      <p class="disclaimer">
+        <strong>Reminder:</strong> None of this is investment advice. Historical patterns
+        are not guarantees. Always do your own research or talk to a financial professional.
+      </p>
+    </section>
+
+    <div class="next-nav">
+      <a class="btn-primary" href="../index.html">&larr; Back to Score</a>
+      <a class="btn-primary" href="ma200.html">Slow cousin: S&amp;P vs 200-day MA &rarr;</a>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>BATS.CO &copy; <span id="footerYear"></span> &middot; For informational purposes only. Not investment advice.</p>
+  </footer>
+
+  <script>
+    window.BATS_DATA_BASE = '../data/';
+    window.BATS_BACKTEST_KIND = 'ma50';
+    window.BATS_INDICATOR_KEY = 'ma50';
+  </script>
+  <script src="../app.js"></script>
+  <script src="../backtest.js"></script>
+  <script src="../ticker-search.js" defer></script>
+</body>
+</html>
