@@ -20,6 +20,9 @@ const BT_MC = (typeof MARKET_CONFIG !== 'undefined')
   : { volCsv: 'vix.csv', volIsOHLC: false, breadthEqualCsv: 'rsp.csv',
       breadthCapCsv: 'spy.csv', rsiCsv: 'spy.csv', indexCsv: 'spx.csv',
       stockCsv: 'spy.csv' };
+// Display name of the index whose forward returns the backtest measures
+// ('S&P 500' or 'Nasdaq 100'), so the result text matches the selected tab.
+const BT_INDEX_NAME = (BT_MC && BT_MC.indexTicker) || 'S&P 500';
 
 async function fetchText(path) {
   const res = await fetch(path);
@@ -682,7 +685,7 @@ function renderBacktest({ summary, baseline, dateFrom, dateTo }) {
 
   metaEl.textContent =
     `${baseline.n.toLocaleString()} trading days sampled, ${dateFrom} → ${dateTo}. ` +
-    `Forward returns are S&P 500 close-to-close, 6 months (126 trading days) and 12 months (252 trading days) after each date.`;
+    `Forward returns are ${BT_INDEX_NAME} close-to-close, 6 months (126 trading days) and 12 months (252 trading days) after each date.`;
 
   // Headline finding — highlight the extremes.
   const veryOversold = summary[0];
@@ -690,13 +693,13 @@ function renderBacktest({ summary, baseline, dateFrom, dateTo }) {
   const veryBullish  = summary[6];
   const parts = [];
   if (veryOversold.n >= 20 && veryOversold.avg12mo != null) {
-    parts.push(`<li>When BATS read <strong>${veryOversold.bucket}</strong> (${veryOversold.n} days), the S&P 500 was up an average of <strong class="${returnClass(veryOversold.avg12mo)}">${fmtPct(veryOversold.avg12mo)}</strong> 12 months later — vs ${fmtPct(baseline.avg12mo)} on any random day.</li>`);
+    parts.push(`<li>When BATS read <strong>${veryOversold.bucket}</strong> (${veryOversold.n} days), the ${BT_INDEX_NAME} was up an average of <strong class="${returnClass(veryOversold.avg12mo)}">${fmtPct(veryOversold.avg12mo)}</strong> 12 months later — vs ${fmtPct(baseline.avg12mo)} on any random day.</li>`);
   }
   if (oversold.n >= 20 && oversold.avg12mo != null) {
-    parts.push(`<li>When BATS read <strong>${oversold.bucket}</strong> (${oversold.n} days), the S&P 500 was up an average of <strong class="${returnClass(oversold.avg12mo)}">${fmtPct(oversold.avg12mo)}</strong> 12 months later.</li>`);
+    parts.push(`<li>When BATS read <strong>${oversold.bucket}</strong> (${oversold.n} days), the ${BT_INDEX_NAME} was up an average of <strong class="${returnClass(oversold.avg12mo)}">${fmtPct(oversold.avg12mo)}</strong> 12 months later.</li>`);
   }
   if (veryBullish.n >= 20 && veryBullish.avg12mo != null) {
-    parts.push(`<li>When BATS read <strong>${veryBullish.bucket}</strong> (${veryBullish.n} days), the S&P 500 was up <strong class="${returnClass(veryBullish.avg12mo)}">${fmtPct(veryBullish.avg12mo)}</strong> 12 months later.</li>`);
+    parts.push(`<li>When BATS read <strong>${veryBullish.bucket}</strong> (${veryBullish.n} days), the ${BT_INDEX_NAME} was up <strong class="${returnClass(veryBullish.avg12mo)}">${fmtPct(veryBullish.avg12mo)}</strong> 12 months later.</li>`);
   }
   if (highlightEl && parts.length) {
     highlightEl.innerHTML = `<ul>${parts.join('')}</ul>`;
