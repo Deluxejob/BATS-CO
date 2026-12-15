@@ -309,11 +309,19 @@ async function runSectorRegimeBacktest() {
 }
 
 // ============================================================
-// % ABOVE 200 MA BACKTEST — daily breadth vs SPX forward returns.
+// % ABOVE N-DAY MA BACKTEST — daily breadth vs SPX forward returns.
+// Shared by the 200-day and 50-day variants; each passes its own CSV
+// and scoring function.
 // ============================================================
 async function runPctAbove200MABacktest() {
+  return runPctAboveBacktest('pct_above_200ma.csv', scorePctAbove200MA);
+}
+async function runPctAbove50MABacktest() {
+  return runPctAboveBacktest('pct_above_50ma.csv', scorePctAbove50MA);
+}
+async function runPctAboveBacktest(csvName, scoreFn) {
   const [pctText, spxText] = await Promise.all([
-    fetchText(DATA_BASE + 'pct_above_200ma.csv'),
+    fetchText(DATA_BASE + csvName),
     fetchText(DATA_BASE + BT_MC.indexCsv),
   ]);
   const pct = parsePctAbove(pctText);
@@ -330,7 +338,7 @@ async function runPctAbove200MABacktest() {
       }
     }
     if (xi == null) continue;
-    const score = scorePctAbove200MA(p.pct);
+    const score = scoreFn(p.pct);
     if (score == null) continue;
     const spxNow = spx[xi].close;
     const spx6   = spx[xi + TRADING_DAYS_6MO];
@@ -700,6 +708,7 @@ document.addEventListener('DOMContentLoaded', () => {
                : kind === 'junk'             ? runJunkBacktest
                : kind === 'ma200'            ? runMa200Backtest
                : kind === 'pct_above_200ma'  ? runPctAbove200MABacktest
+               : kind === 'pct_above_50ma'   ? runPctAbove50MABacktest
                : kind === 'sector_regime'    ? runSectorRegimeBacktest
                : kind === 'yield_spread'     ? runYieldSpreadBacktest
                : kind === 'blended'          ? runBlendedBacktest
