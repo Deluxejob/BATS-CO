@@ -1,64 +1,267 @@
 {
   "source": "Yahoo Finance / query1.finance.yahoo.com search endpoint",
   "query": "S&P 500",
-  "fetchedAt": 1797883449,
-  "latestPublishedAt": 1797882920,
+  "fetchedAt": 1797906826,
+  "latestPublishedAt": 1797906002,
   "items": [
+    {
+      "title": "History Says This Simple Investing Strategy Is the Best Way to Survive a Bear Market or Recession",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/history-says-simple-investing-strategy-022002622.html",
+      "publisher": "Motley Fool",
+      "publishedAt": 1797906002,
+      "id": "ded9ef62-a3e7-3339-9da5-4c4648a0870e"
+    },
+    {
+      "title": "Buffett Named Vanguard for His 90/10 Plan. 2 iShares ETFs Do It for $180 a Year on $500,000",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/buffett-named-vanguard-90-10-020357171.html",
+      "publisher": "24/7 Wall St.",
+      "publishedAt": 1797905037,
+      "id": "939a27f5-d515-32a0-909f-b906be28bb0b"
+    },
+    {
+      "title": "Here's What I'm Doing to Prepare for the Next Bear Market",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/heres-im-doing-prepare-next-014302959.html",
+      "publisher": "Motley Fool",
+      "publishedAt": 1797903782,
+      "id": "0c7df52e-97d8-3ae0-92a7-1649d7c72a67"
+    },
+    {
+      "title": "Why Roblox Stock Crushed the Market on Monday",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-roblox-stock-crushed-market-013622112.html",
+      "publisher": "Motley Fool",
+      "publishedAt": 1797903382,
+      "id": "2a5e9b2f-a9b8-3f02-bbf0-58ccab806980"
+    },
+    {
+      "title": "4 Big ETF Takeaways as 2026 Comes to a Close",
+      "link": "https://finance.yahoo.com/markets/options/articles/4-big-etf-takeaways-2026-012745089.html",
+      "publisher": "etf.com",
+      "publishedAt": 1797902865,
+      "id": "49cad36f-1c1b-3e40-9091-79eb13f23e21"
+    },
+    {
+      "title": "U.S. stock futures steady after Wall St rises for 4th consecutive session",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-003856886.html",
+      "publisher": "Investing.com",
+      "publishedAt": 1797899936,
+      "id": "75f833fb-c1ec-3c45-a5a8-13fd03f59716"
+    },
+    {
+      "title": "S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally — NVDA, ANT, DKNG, AMZN, UBER In Focus",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-jumps-fourth-session-001746710.html",
+      "publisher": "Stocktwits",
+      "publishedAt": 1797898666,
+      "id": "df7ff7e9-c8f7-37b5-8577-1b3bb5c6bc3e"
+    },
+    {
+      "title": "A 44-Year-Old Bought $10,000 of Gold the Day It Became as Easy to Buy as a Stock in 2004. Now 66, She Has About $76,400 and Saw It Rise in 2008 as Stocks Sank",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/44-old-bought-10-000-235200992.html",
+      "publisher": "24/7 Wall St.",
+      "publishedAt": 1797897120,
+      "id": "5ec9a79d-a29b-38fd-9d80-c71d2a931bf8"
+    },
+    {
+      "title": "Stock Market Today, Dec. 21: Rivian Jumps Amid Autonomy and Santa Claus Rally Optimism",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-21-230519437.html",
+      "publisher": "Motley Fool",
+      "publishedAt": 1797894319,
+      "id": "16eb29aa-ec7b-3bfe-b078-ff50a864df2d"
+    },
+    {
+      "title": "ETF Inflows Near $117B as 2026 Total Climbs to $2.16T",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/etf-inflows-near-117b-2026-230518360.html",
+      "publisher": "etf.com",
+      "publishedAt": 1797894318,
+      "id": "e7dccb20-4091-3fd6-8cf3-398936ec65a0"
+    },
+    {
+      "title": "BC-Select Stock Indices",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/bc-select-stock-indices-223014598.html",
+      "publisher": "Associated Press",
+      "publishedAt": 1797892214,
+      "id": "3505c66f-b32c-3a8e-a50a-976adeefd67e"
+    },
+    {
+      "title": "Stock Market Today, Dec. 21: Stellantis Rises as It Focuses on Core Business and May Raise U.S. Prices",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-21-222936360.html",
+      "publisher": "Motley Fool",
+      "publishedAt": 1797892176,
+      "id": "e7ee60d4-5f03-370c-9559-1f355fd07f38"
+    },
+    {
+      "title": "Anthropic's Addition to the NASDAQ-100 Marred by a Stunning Fall From Grace. What Gives?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/anthropics-addition-nasdaq-100-marred-222822068.html",
+      "publisher": "Motley Fool",
+      "publishedAt": 1797892102,
+      "id": "c30f1b97-432e-3f37-a870-889fede81e14"
+    },
+    {
+      "title": "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-21-222015166.html",
+      "publisher": "Motley Fool",
+      "publishedAt": 1797891615,
+      "id": "7247f536-b131-3b81-bfee-5eb1840f976e"
+    },
+    {
+      "title": "If a Stock Market Crash Is Coming, Warren Buffett Said This Is the No. 1 Move Investors Should Make",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-crash-coming-warren-222001285.html",
+      "publisher": "Motley Fool",
+      "publishedAt": 1797891601,
+      "id": "fcf33784-a45b-3a5f-a9d0-4dfbebb0646d"
+    },
+    {
+      "title": "Morgan Stanley’s Wilson Is ‘Very’ Bullish On S&P 500, Thinks Bull Market ‘Has Resumed In Earnest’",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-wilson-very-bullish-221720203.html",
+      "publisher": "Stocktwits",
+      "publishedAt": 1797891440,
+      "id": "665f706f-b374-3510-9153-93440fbc589b"
+    },
+    {
+      "title": "Update: US Equity Indexes Advance as Communication Services Offsets Declines in Chipmakers While Treasury Yields Rise",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-advance-communication-220701803.html",
+      "publisher": "MT Newswires",
+      "publishedAt": 1797890821,
+      "id": "5cbdcc50-a3c7-3c2d-aa17-4c8a6b3dcb53"
+    },
+    {
+      "title": "Stock Market Today, Dec. 21: AST SpaceMobile Jumps on Carrier Joint Venture Naming It Direct-to-Device Partner",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-21-220509651.html",
+      "publisher": "Motley Fool",
+      "publishedAt": 1797890709,
+      "id": "e5633037-964c-3303-b144-fc267bb11cbb"
+    },
+    {
+      "title": "He’s Gen X and Has Survived Three Market Crashes, So at 58 He Keeps His $800,000 401(k) in Cash. Playing It Safe Costs Him About $308,000 Before He Even Retires",
+      "link": "https://finance.yahoo.com/markets/options/articles/gen-x-survived-three-market-220140526.html",
+      "publisher": "24/7 Wall St.",
+      "publishedAt": 1797890500,
+      "id": "aa8090a7-4424-317d-b653-28d694735d36"
+    },
+    {
+      "title": "From $1,000 to More Than $12,000 in a Decade: Apple’s Run Continues, With Shares Up More Than 20% in 2026",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/1-000-more-12-000-215148836.html",
+      "publisher": "24/7 Wall St.",
+      "publishedAt": 1797889908,
+      "id": "fcd51559-6e65-3616-aecb-72555458135c"
+    },
+    {
+      "title": "Update: Wall Street Stretches Rally as Holiday-Shortened Week Begins",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-stretches-rally-holiday-214512633.html",
+      "publisher": "MT Newswires",
+      "publishedAt": 1797889512,
+      "id": "9e997bf6-9fb3-30e5-875f-88a55909b8e1"
+    },
+    {
+      "title": "Prediction: Nvidia Stock Will Be Here 1 Year From Now",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-nvidia-stock-1-now-213501961.html",
+      "publisher": "Motley Fool",
+      "publishedAt": 1797888901,
+      "id": "e8f92278-09a2-3df4-9c47-7e300375a761"
+    },
+    {
+      "title": "Wall Street and oil gain as investors eye AI, inflation risks",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/shares-rise-asia-inflation-nvidia-005107009.html",
+      "publisher": "Reuters",
+      "publishedAt": 1797888852,
+      "id": "d4c1a530-728c-3b2e-8d8c-c0216889ba59"
+    },
+    {
+      "title": "Freight sector outlook for 2027: XPO, CSX, and rail stocks after the cycle turn",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/freight-sector-outlook-2027-xpo-212617160.html",
+      "publisher": "Investing.com",
+      "publishedAt": 1797888377,
+      "id": "82d5022b-fdc2-301a-90a6-8980fe619bc8"
+    },
+    {
+      "title": "Wall St closes higher for fourth straight day as Alphabet, Meta climb",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-futures-hit-five-125245389.html",
+      "publisher": "Reuters",
+      "publishedAt": 1797888276,
+      "id": "aaea8421-cbc4-3c28-a6c6-65dfb52e71d5"
+    },
+    {
+      "title": "Cantor Fitzgerald downgrades four AI infrastructure stocks: what to monitor",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cantor-fitzgerald-downgrades-four-ai-212100044.html",
+      "publisher": "Investing.com",
+      "publishedAt": 1797888060,
+      "id": "f9c8503a-f5fa-3850-a508-ad9b5b365adc"
+    },
+    {
+      "title": "How major US stock indexes fared Monday 12/21/2026",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html",
+      "publisher": "Associated Press",
+      "publishedAt": 1797887934,
+      "id": "0eceb034-8b1a-358b-9d9f-1da4f9cb30bf"
+    },
+    {
+      "title": "Stocks Rise on Solid Fundamentals and Seasonal Hope: Stock Market Today",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-rise-solid-fundamentals-seasonal-211458331.html",
+      "publisher": "Kiplinger",
+      "publishedAt": 1797887698,
+      "id": "6504224f-ef4a-3f45-aa4d-e7f636f67bd3"
+    },
+    {
+      "title": "Stock market today: Dow, S&P 500, Nasdaq rise for 4th straight day to kick off shortened Christmas week",
+      "link": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html",
+      "publisher": "Yahoo Finance",
+      "publishedAt": 1797887137,
+      "id": "2b521288-bf97-46eb-9cb5-bf4529813d2c"
+    },
+    {
+      "title": "Tech Stocks Rebound For the Fourth Straight Session. Markets Rose Again.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/tech-stocks-rebound-fourth-straight-210501819.html",
+      "publisher": "International Business Times",
+      "publishedAt": 1797887101,
+      "id": "3cf27d8e-1181-3607-93b4-b5a86deaa3d3"
+    },
+    {
+      "title": "The Santa Claus Rally Arrived Early. What History Says Comes Next.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/santa-claus-rally-arrived-early-210423838.html",
+      "publisher": "Motley Fool",
+      "publishedAt": 1797887063,
+      "id": "9115f4ef-5892-302f-a8dc-f1126ab95296"
+    },
+    {
+      "title": "Update: US Equity Indexes Rise as Communication Services Offsets Declines in Chipmakers",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-communication-205914974.html",
+      "publisher": "MT Newswires",
+      "publishedAt": 1797886754,
+      "id": "1672a727-81c3-3ead-adc4-48bc7c82bad6"
+    },
+    {
+      "title": "What Next For Ondas Stock After The Jump?",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/next-ondas-stock-jump-202007123.html",
+      "publisher": "Trefis",
+      "publishedAt": 1797884407,
+      "id": "0c8444fd-596b-3a20-8f13-c3af213396fb"
+    },
+    {
+      "title": "Anthropic shares plunge 11% after stock joins Nasdaq 100 index",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/anthropic-shares-plunge-11-stock-200010086.html",
+      "publisher": "NY Post",
+      "publishedAt": 1797883210,
+      "id": "96526e07-7dc1-365a-aeda-58f1cc7e258e"
+    },
+    {
+      "title": "VXUS Vs VTI: Foreign Stocks Led, Then Lagged",
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/vxus-vs-vti-foreign-stocks-200006006.html",
+      "publisher": "Trefis",
+      "publishedAt": 1797883206,
+      "id": "24e819d9-84da-33e9-8fd1-f8d2c92e9196"
+    },
+    {
+      "title": "Best Blue-Chip Dividend Stocks to Buy for 2027 and Beyond",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/best-blue-chip-dividend-stocks-195842982.html",
+      "publisher": "Kiplinger",
+      "publishedAt": 1797883122,
+      "id": "0930fd11-45b1-32a5-aab8-b11ad98fd536"
+    },
     {
       "title": "Dollar dips as improving risk appetite lifts stocks",
       "link": "https://finance.yahoo.com/markets/currencies/articles/dollar-off-highs-supported-traders-005220817.html",
       "publisher": "Reuters",
       "publishedAt": 1797882920,
       "id": "1825baaa-88fd-32e4-9283-89e95e898a11"
-    },
-    {
-      "title": "Stock market today: Dow, S&P 500, edge higher in kick off to shortened Christmas trading week",
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html",
-      "publisher": "Yahoo Finance",
-      "publishedAt": 1797882325,
-      "id": "2b521288-bf97-46eb-9cb5-bf4529813d2c"
-    },
-    {
-      "title": "Wall St eyes fourth day of gains as Alphabet, Meta climb",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-100-futures-hit-five-125245389.html",
-      "publisher": "Reuters",
-      "publishedAt": 1797882278,
-      "id": "aaea8421-cbc4-3c28-a6c6-65dfb52e71d5"
-    },
-    {
-      "title": "After XLE's Best Years, 8 Of 14 Lost Money",
-      "link": "https://finance.yahoo.com/energy/articles/xles-best-years-8-14-194004434.html",
-      "publisher": "Trefis",
-      "publishedAt": 1797882004,
-      "id": "6be39ca3-e4e2-3285-a85a-eb78a8337faa"
-    },
-    {
-      "title": "Warren Buffett Wrote That Investors Unwilling to Own a Stock for 10 Years Shouldn't Own It for 10 Minutes. The Stock Market's History Says He Was Right.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-wrote-investors-unwilling-193302208.html",
-      "publisher": "Motley Fool",
-      "publishedAt": 1797881582,
-      "id": "6697a2a4-9444-3570-9832-3e044d039a60"
-    },
-    {
-      "title": "XLB: No Five-Year Win Over The Market Since 2009",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/xlb-no-five-win-over-193011110.html",
-      "publisher": "Trefis",
-      "publishedAt": 1797881411,
-      "id": "7ec9678b-2502-32ce-af1e-f29a7e9593c6"
-    },
-    {
-      "title": "Is Booking Holdings Stock's Drop A Chance To Buy?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/booking-holdings-stocks-drop-chance-192004017.html",
-      "publisher": "Trefis",
-      "publishedAt": 1797880804,
-      "id": "086fdf92-50d6-3148-84a7-67808a7926d9"
-    },
-    {
-      "title": "When Congress Cut Defense, Lockheed Returned 92%",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/congress-cut-defense-lockheed-returned-191018315.html",
-      "publisher": "Trefis",
-      "publishedAt": 1797880218,
-      "id": "2457baec-973c-3c72-8c68-bf5c3710ca4b"
     },
     {
       "title": "VTI Roth Conversion: Slicing $500,000 Beats A 6% Dip",
@@ -68,13 +271,6 @@
       "id": "2c962e74-e134-3965-9693-539105e98928"
     },
     {
-      "title": "S&P 500 Rallies Ahead of Christmas, But Could Still Face Historic Year-End Losing Streak",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-rallies-ahead-christmas-190947439.html",
-      "publisher": "First for Money",
-      "publishedAt": 1797880187,
-      "id": "ee1064ac-fc6c-3988-b750-542cc565eb1f"
-    },
-    {
       "title": "Why AST SpaceMobile Stock Is Skyrocketing Again Today",
       "link": "https://finance.yahoo.com/markets/stocks/articles/why-ast-spacemobile-stock-skyrocketing-190701449.html",
       "publisher": "Motley Fool",
@@ -82,214 +278,11 @@
       "id": "de173c84-2556-3348-a8ce-96d192678731"
     },
     {
-      "title": "Have $10,000 to Invest? Here's How to Build Your Own Mini Berkshire Hathaway Portfolio Before 2027.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/10-000-invest-heres-build-190301137.html",
-      "publisher": "Motley Fool",
-      "publishedAt": 1797879781,
-      "id": "e804d221-b499-3fcf-97fd-37bc6cc12a91"
-    },
-    {
-      "title": "Equal Weight Beat The S&P 500. Switch Now?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/equal-weight-beat-p-500-190009857.html",
-      "publisher": "Trefis",
-      "publishedAt": 1797879609,
-      "id": "d598f257-391f-3a91-8fbf-f38fd8b962c1"
-    },
-    {
       "title": "Update: US Equity Indexes Extend Rally Despite AI Chip Export Curbs",
       "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-extend-rally-185220435.html",
       "publisher": "MT Newswires",
       "publishedAt": 1797879140,
       "id": "8c0a5a77-199c-39ee-8e79-cfa9a4ad79cb"
-    },
-    {
-      "title": "Wall Street higher as investors eye AI, inflation risks",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/shares-rise-asia-inflation-nvidia-005107009.html",
-      "publisher": "Reuters",
-      "publishedAt": 1797879015,
-      "id": "d4c1a530-728c-3b2e-8d8c-c0216889ba59"
-    },
-    {
-      "title": "Meet the 3 Healthcare Stocks Crushing the \"Magnificent Seven\" in 2026",
-      "link": "https://finance.yahoo.com/healthcare/articles/meet-3-healthcare-stocks-crushing-184302858.html",
-      "publisher": "Motley Fool",
-      "publishedAt": 1797878582,
-      "id": "22e96c00-1d7a-3a10-9cfe-f65f56d3c17a"
-    },
-    {
-      "title": "Update: Equities Rise Intraday Even as Anthropic Declines",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/equities-rise-intraday-even-anthropic-184246159.html",
-      "publisher": "MT Newswires",
-      "publishedAt": 1797878566,
-      "id": "8a909031-84de-3963-94f7-e1a728120437"
-    },
-    {
-      "title": "Is The RDVI ETF Worth Holding After Its Slide?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/rdvi-etf-worth-holding-slide-184047851.html",
-      "publisher": "Trefis",
-      "publishedAt": 1797878447,
-      "id": "5023c0e5-b841-3cd6-858b-680b31fbe7b3"
-    },
-    {
-      "title": "What Would Celestica's CEO Say Now?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/celesticas-ceo-now-184004882.html",
-      "publisher": "Trefis",
-      "publishedAt": 1797878404,
-      "id": "a1f4f8c7-7ea4-32b8-a91e-71c214c457ca"
-    },
-    {
-      "title": "Was There Any Sign Palantir Stock Would Run?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sign-palantir-stock-run-184004430.html",
-      "publisher": "Trefis",
-      "publishedAt": 1797878404,
-      "id": "e2387fa0-b7cc-3a70-aff9-c8a26de64816"
-    },
-    {
-      "title": "Forget the Magnificent Seven. These 3 Boring Stocks Could Be Magnificent Investments in 2027.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/forget-magnificent-seven-3-boring-183901109.html",
-      "publisher": "Motley Fool",
-      "publishedAt": 1797878341,
-      "id": "8baa32df-7c64-3a0e-98fd-42f94c7fa355"
-    },
-    {
-      "title": "A Decade Ago, $1,000 in TJX Companies Would Have Become More Than $4,000, Even With Shares Down More Than 7% This Year",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/decade-ago-1-000-tjx-183552178.html",
-      "publisher": "24/7 Wall St.",
-      "publishedAt": 1797878152,
-      "id": "878cec22-3dfa-33bb-9c7b-4ae2539ed6fa"
-    },
-    {
-      "title": "Berkshire Hathaway Stock Hasn’t Had a Losing Year Since 2015",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-stock-hasn-t-183209443.html",
-      "publisher": "24/7 Wall St.",
-      "publishedAt": 1797877929,
-      "id": "1834229f-2e9f-398d-9a29-497713443333"
-    },
-    {
-      "title": "What Changed In Skydance's Story?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/changed-skydances-story-183005445.html",
-      "publisher": "Trefis",
-      "publishedAt": 1797877805,
-      "id": "23be7ba1-fbe4-3917-bc40-3db162bf31bd"
-    },
-    {
-      "title": "Anthropic Is Plummeting Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027?",
-      "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-plummeting-today-artificial-intelligence-183002772.html",
-      "publisher": "Motley Fool",
-      "publishedAt": 1797877802,
-      "id": "28fc4701-3ee1-39a0-b1c8-6bb57439be24"
-    },
-    {
-      "title": "Equity Market Selloff May Temporarily 'Constrain' Bank M&A Deal Activity, Deutsche Bank Says",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/equity-market-selloff-may-temporarily-182901945.html",
-      "publisher": "MT Newswires",
-      "publishedAt": 1797877741,
-      "id": "3c46fa41-29ce-30aa-86d9-c094de208a89"
-    },
-    {
-      "title": "Update: US Equity Indexes Rise Amid Tighter AI Chip Export Rules",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-amid-174844180.html",
-      "publisher": "MT Newswires",
-      "publishedAt": 1797875324,
-      "id": "e4012d6d-aa0e-3e0a-9458-7dd72fb09b34"
-    },
-    {
-      "title": "Stock Market Midday, Dec. 21: Markets Edge Higher, Google's Gemini Helium Lifts Alphabet",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-dec-21-173849643.html",
-      "publisher": "Motley Fool",
-      "publishedAt": 1797874729,
-      "id": "5fef79d9-2e38-3534-b042-87fbc9a8a4f3"
-    },
-    {
-      "title": "Stocks Surge Into Year End as Volatility Gauges Tumble and Chipmakers Lead",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-surge-end-volatility-gauges-171600035.html",
-      "publisher": "CNW Group",
-      "publishedAt": 1797873360,
-      "id": "14a03872-6bf4-3f06-9a37-00ddb50801c3"
-    },
-    {
-      "title": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
-      "link": "https://finance.yahoo.com/technology/ai/articles/decrypt-person-2026-jensen-huang-170103492.html",
-      "publisher": "decrypt",
-      "publishedAt": 1797872463,
-      "id": "a35404bb-5600-31c9-9dec-81f3a15d30c4"
-    },
-    {
-      "title": "Stock markets rise on AI recovery",
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html",
-      "publisher": "AFP",
-      "publishedAt": 1797872461,
-      "id": "4b5a9c7d-842e-3700-a9ff-cd3a79bfe8ff"
-    },
-    {
-      "title": "President Donald Trump Is About to Enter the Third Year of His Presidency. History Has Fantastic News for Stock Market Investors",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/president-donald-trump-enter-third-162001230.html",
-      "publisher": "Motley Fool",
-      "publishedAt": 1797870001,
-      "id": "10b4547d-e857-32fb-af3e-eb0174f82d26"
-    },
-    {
-      "title": "Palvella Therapeutics Joins Nasdaq Biotechnology Index",
-      "link": "https://finance.yahoo.com/healthcare/articles/palvella-therapeutics-joins-nasdaq-biotechnology-154548695.html",
-      "publisher": "MT Newswires",
-      "publishedAt": 1797867948,
-      "id": "12078626-b3e8-33b9-a87c-c1805c05a687"
-    },
-    {
-      "title": "What Sent Rubrik Stock Higher On Friday?",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sent-rubrik-stock-higher-friday-154005358.html",
-      "publisher": "Trefis",
-      "publishedAt": 1797867605,
-      "id": "fee8075b-485f-3a52-96bb-c8820ffd16e6"
-    },
-    {
-      "title": "Belite Bio Joins Nasdaq Biotechnology Index",
-      "link": "https://finance.yahoo.com/healthcare/articles/belite-bio-joins-nasdaq-biotechnology-153416441.html",
-      "publisher": "MT Newswires",
-      "publishedAt": 1797867256,
-      "id": "5914a7d8-4b89-3fc5-89c7-79f9229f5431"
-    },
-    {
-      "title": "BC-Most Active Stocks",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153017986.html",
-      "publisher": "Associated Press",
-      "publishedAt": 1797867017,
-      "id": "a914898a-a82d-371f-9da7-fa0b06183cb2"
-    },
-    {
-      "title": "First Northern Community Bancorp Rings the Nasdaq Opening Bell",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/first-northern-community-bancorp-rings-150500716.html",
-      "publisher": "Business Wire",
-      "publishedAt": 1797865500,
-      "id": "c33e5009-96b0-3367-93dc-577a1b4c7414"
-    },
-    {
-      "title": "Berkshire Hathaway Stock Fell Less Than the Nasdaq in Every Correction Since 1992. History Says It Usually Lags the Rebound.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-stock-fell-less-145301072.html",
-      "publisher": "Motley Fool",
-      "publishedAt": 1797864781,
-      "id": "ec495b44-f677-3644-a160-6ef1b9ede788"
-    },
-    {
-      "title": "Pre-Markets in Green to Start Christmas Shortened Week",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/pre-markets-green-start-christmas-145300608.html",
-      "publisher": "Zacks",
-      "publishedAt": 1797864780,
-      "id": "82b3b556-7b8e-3b44-af47-6770769e8dc0"
-    },
-    {
-      "title": "Wall St opens higher as megacaps boost year-end rally hopes",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/wall-st-opens-higher-megacaps-143719636.html",
-      "publisher": "Reuters",
-      "publishedAt": 1797863839,
-      "id": "36660365-0601-3128-a77d-491957fb41ac"
-    },
-    {
-      "title": "Do Investors See Santa Claus? Pre-Markets Up",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/investors-see-santa-claus-pre-142500985.html",
-      "publisher": "Zacks",
-      "publishedAt": 1797863100,
-      "id": "0e7e8726-ad5e-3156-8231-f454c9a3a711"
     }
   ]
 }
