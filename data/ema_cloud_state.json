@@ -1,15 +1,15 @@
 {
  "QQQ": {
   "aboveBias": true,
-  "bar": "2026-12-21T15:30:00-05:00",
-  "bars": 5080,
+  "bar": "2026-12-22T15:30:00-05:00",
+  "bars": 5061,
   "belowBias": false,
-  "close": 678.0,
-  "ema12": 674.12,
-  "ema34": 662.98,
-  "ema5": 676.64,
-  "ema50": 658.7,
-  "fastCloudUp": true,
+  "close": 667.66,
+  "ema12": 669.17,
+  "ema34": 664.29,
+  "ema5": 667.73,
+  "ema50": 660.68,
+  "fastCloudUp": false,
   "history": [
    {
     "at": "2026-10-08T10:30:00-04:00",
@@ -94,12 +94,18 @@
     "price": 641.61,
     "reason": "price above the 34/50 cloud and the 5/12 cloud up",
     "state": "LONG"
+   },
+   {
+    "at": "2026-12-22T10:30:00-05:00",
+    "price": 665.69,
+    "reason": "the 5/12 cloud turned down",
+    "state": "CASH"
    }
   ],
-  "lastChecked": "2026-12-21T22:12:28+00:00",
-  "reason": "price above the 34/50 cloud and the 5/12 cloud up",
-  "since": "2026-12-16T14:30:00-05:00",
-  "sincePrice": 641.61,
-  "state": "LONG"
+  "lastChecked": "2026-12-22T20:31:04+00:00",
+  "reason": "the 5/12 cloud turned down",
+  "since": "2026-12-22T10:30:00-05:00",
+  "sincePrice": 665.69,
+  "state": "CASH"
  }
 }
